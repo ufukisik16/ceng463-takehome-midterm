@@ -1,0 +1,2 @@
+partition,model_A,model_B,n_rows,B,macro_f1_A,macro_f1_B,observed_diff,boot_mean_diff,boot_se,ci95_lo,ci95_hi,share_diff_le_0,disagree_rows
+validation,Random Forest,AdaBoost,8235,2000,0.7253823678366902,0.7110359993784509,0.014346368458239334,0.014135608781001612,0.006081602685695502,0.00268690977704138,0.026398518574632185,0.006,517

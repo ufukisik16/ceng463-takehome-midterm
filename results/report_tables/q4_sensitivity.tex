@@ -1,0 +1,22 @@
+\begin{tabular}{lllrrrrrr}
+\toprule
+sweep & model & setting & cv\_macro\_f1 & cv\_macro\_f1\_std & fit\_s & val\_macro\_f1 & val\_recall\_1 & val\_roc\_auc \\
+\midrule
+S1 encoding & Decision Tree & ordinal codes & 0.687 & 0.014 & 0.074 & 0.706 & 0.613 & 0.791 \\
+S1 encoding & Decision Tree & one-hot & 0.685 & 0.011 & 0.105 & 0.706 & 0.613 & 0.791 \\
+S3 class weighting & Decision Tree & class\_weight=None & 0.624 & 0.010 & 0.067 & 0.615 & 0.176 & 0.773 \\
+S3 class weighting & Decision Tree & class\_weight=balanced & 0.687 & 0.014 & 0.095 & 0.706 & 0.613 & 0.791 \\
+S1 encoding & Random Forest & ordinal codes & 0.710 & 0.010 & 5.805 & 0.725 & 0.556 & 0.809 \\
+S1 encoding & Random Forest & one-hot & 0.708 & 0.009 & 8.554 & 0.726 & 0.570 & 0.809 \\
+S3 class weighting & Random Forest & class\_weight=None & 0.661 & 0.007 & 5.236 & 0.667 & 0.269 & 0.810 \\
+S3 class weighting & Random Forest & class\_weight=balanced\_subsample & 0.710 & 0.010 & 5.274 & 0.725 & 0.556 & 0.809 \\
+S1 encoding & AdaBoost & ordinal codes & 0.694 & 0.010 & 1.035 & 0.711 & 0.513 & 0.796 \\
+S1 encoding & AdaBoost & one-hot & 0.694 & 0.010 & 1.806 & 0.711 & 0.513 & 0.796 \\
+S3 class weighting & AdaBoost & class\_weight=None & 0.616 & 0.011 & 1.074 & 0.609 & 0.167 & 0.798 \\
+S3 class weighting & AdaBoost & class\_weight=balanced & 0.694 & 0.010 & 1.136 & 0.711 & 0.513 & 0.796 \\
+S1 encoding & Gradient Boosting & ordinal codes & 0.681 & 0.011 & 3.162 & 0.700 & 0.664 & 0.823 \\
+S1 encoding & Gradient Boosting & one-hot & 0.679 & 0.008 & 5.236 & 0.695 & 0.665 & 0.820 \\
+S3 class weighting & Gradient Boosting & class\_weight=None & 0.656 & 0.005 & 3.883 & 0.653 & 0.241 & 0.818 \\
+S3 class weighting & Gradient Boosting & class\_weight=balanced & 0.681 & 0.011 & 3.093 & 0.700 & 0.664 & 0.823 \\
+\bottomrule
+\end{tabular}

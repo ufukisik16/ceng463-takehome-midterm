@@ -1,0 +1,5 @@
+weight_distribution,normalisation,draws,win_share_Logistic Regression,win_share_Categorical NB,win_share_Random Forest,win_share_AdaBoost,win_share_Gradient Boosting
+uniform simplex (Dirichlet 1),minmax,10000,0.2919,0.4522,0.2178,0.0381,0.0
+uniform simplex (Dirichlet 1),rank,10000,0.2139,0.5253,0.1464,0.1144,0.0
+around base weights (Dirichlet 20·w),minmax,10000,0.0063,0.3712,0.6134,0.0091,0.0
+around base weights (Dirichlet 20·w),rank,10000,0.0012,0.4463,0.378,0.1745,0.0

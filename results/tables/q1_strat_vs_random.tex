@@ -1,0 +1,27 @@
+\begin{table}
+\label{tab:q1_strat_vs_random}
+\begin{tabular}{rllrrrr}
+\toprule
+n\_total & scheme & partition & mean\_abs\_dev\_pp & p95\_abs\_dev\_pp & max\_abs\_dev\_pp & min\_n\_pos \\
+\midrule
+41176 & random & test & 0.262 & 0.658 & 0.924 & 855 \\
+41176 & stratified & test & 0.001 & 0.001 & 0.001 & 928 \\
+41176 & random & train & 0.098 & 0.270 & 0.366 & 2693 \\
+41176 & stratified & train & 0.001 & 0.001 & 0.001 & 2783 \\
+41176 & random & val & 0.245 & 0.593 & 1.011 & 864 \\
+41176 & stratified & val & 0.003 & 0.003 & 0.003 & 928 \\
+2000 & random & test & 1.232 & 3.000 & 4.250 & 28 \\
+2000 & stratified & test & 0.066 & 0.150 & 0.150 & 37 \\
+2000 & random & train & 0.469 & 1.167 & 1.617 & 109 \\
+2000 & stratified & train & 0.020 & 0.033 & 0.033 & 112 \\
+2000 & random & val & 1.208 & 3.000 & 5.150 & 26 \\
+2000 & stratified & val & 0.067 & 0.150 & 0.150 & 37 \\
+300 & random & test & 2.770 & 7.333 & 11.000 & 0 \\
+300 & stratified & test & 0.484 & 1.000 & 1.000 & 4 \\
+300 & random & train & 1.104 & 2.561 & 4.333 & 7 \\
+300 & stratified & train & 0.136 & 0.222 & 0.222 & 12 \\
+300 & random & val & 2.793 & 6.350 & 9.667 & 2 \\
+300 & stratified & val & 0.479 & 1.000 & 1.000 & 4 \\
+\bottomrule
+\end{tabular}
+\end{table}

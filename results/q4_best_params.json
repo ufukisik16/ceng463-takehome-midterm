@@ -1,0 +1,47 @@
+{
+  "Decision Tree": {
+    "params": {
+      "clf__ccp_alpha": 0.0005,
+      "clf__class_weight": "balanced",
+      "clf__criterion": "gini",
+      "clf__max_depth": 4,
+      "clf__min_samples_leaf": 1
+    },
+    "params_str": "ccp_alpha=0.0005, class_weight=balanced, criterion=gini, max_depth=4, min_samples_leaf=1",
+    "cv_macro_f1": 0.6873716045132342,
+    "encoding": "ordinal"
+  },
+  "Random Forest": {
+    "params": {
+      "clf__class_weight": "balanced_subsample",
+      "clf__max_depth": 16,
+      "clf__max_features": 0.5,
+      "clf__min_samples_leaf": 5
+    },
+    "params_str": "class_weight=balanced_subsample, max_depth=16, max_features=0.5, min_samples_leaf=5",
+    "cv_macro_f1": 0.7098414798801138,
+    "encoding": "ordinal"
+  },
+  "AdaBoost": {
+    "params": {
+      "clf__class_weight": "balanced",
+      "clf__estimator__estimator__max_depth": 1,
+      "clf__estimator__learning_rate": 0.1,
+      "clf__estimator__n_estimators": 100
+    },
+    "params_str": "class_weight=balanced, base_max_depth=1, learning_rate=0.1, n_estimators=100",
+    "cv_macro_f1": 0.6941451381693369,
+    "encoding": "ordinal"
+  },
+  "Gradient Boosting": {
+    "params": {
+      "clf__class_weight": "balanced",
+      "clf__estimator__learning_rate": 0.1,
+      "clf__estimator__max_depth": 4,
+      "clf__estimator__n_estimators": 100
+    },
+    "params_str": "class_weight=balanced, learning_rate=0.1, max_depth=4, n_estimators=100",
+    "cv_macro_f1": 0.6805567026762142,
+    "encoding": "ordinal"
+  }
+}

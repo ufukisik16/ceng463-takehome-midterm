@@ -1,0 +1,3 @@
+criterion,best_params,cv_macro_f1,cv_macro_f1_std,cv_train_macro_f1,val_macro_f1,val_roc_auc,n_leaves,depth
+gini,"ccp_alpha=0.0005, class_weight=balanced, max_depth=4, min_samples_leaf=1",0.6873716045132342,0.014053267408494488,0.6896820490122846,0.70638918719892,0.7914684136137762,10,4
+entropy,"ccp_alpha=0.0005, class_weight=balanced, max_depth=8, min_samples_leaf=20",0.6868908310790512,0.014830679342989237,0.6948756350015375,0.7111899083147849,0.8079589334506828,35,8

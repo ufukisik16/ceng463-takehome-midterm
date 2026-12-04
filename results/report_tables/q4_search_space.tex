@@ -1,0 +1,10 @@
+\begin{tabular}{lr>{\raggedright\arraybackslash}p{10.5cm}}
+\toprule
+model & configs & grid \\
+\midrule
+AdaBoost & 24 & class\_weight ∈ \{balanced, None\}; base\_max\_depth ∈ \{1, 2\}; learning\_rate ∈ \{0.1, 0.5, 1.0\}; n\_estimators ∈ \{100, 300\} \\
+Decision Tree & 216 & ccp\_alpha ∈ \{0.0, 0.0001, 0.0005\}; class\_weight ∈ \{balanced, None\}; criterion ∈ \{gini, entropy\}; max\_depth ∈ \{4, 6, 8, 10, 14, None\}; min\_samples\_leaf ∈ \{1, 20, 100\} \\
+Gradient Boosting & 24 & class\_weight ∈ \{balanced, None\}; learning\_rate ∈ \{0.05, 0.1, 0.3\}; max\_depth ∈ \{2, 4\}; n\_estimators ∈ \{100, 300\} \\
+Random Forest & 24 & class\_weight ∈ \{balanced\_subsample, None\}; max\_depth ∈ \{8, 16, None\}; max\_features ∈ \{0.5, sqrt\}; min\_samples\_leaf ∈ \{1, 5\} \\
+\bottomrule
+\end{tabular}

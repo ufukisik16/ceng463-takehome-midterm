@@ -1,0 +1,12 @@
+\begin{tabular}{lrrrrrr}
+\toprule
+model & train\_RMSE & val\_MAE & val\_RMSE & val\_R2 & val\_RMSE\_uncapped & fit\_s \\
+\midrule
+Dummy (mean) & 115,645 & 91,190 & 115,312 & -0.000 & 99,743 & 0.021 \\
+OLS & 68,347 & 50,404 & 69,957 & 0.632 & 62,298 & 0.014 \\
+Ridge & 68,347 & 50,404 & 69,956 & 0.632 & 62,298 & 0.020 \\
+Lasso & 68,347 & 50,403 & 69,954 & 0.632 & 62,295 & 0.030 \\
+Decision Tree & 50,315 & 39,601 & 59,770 & 0.731 & 54,915 & 0.077 \\
+Random Forest & 18,163 & 32,774 & 50,285 & 0.810 & 45,620 & 3.376 \\
+\bottomrule
+\end{tabular}

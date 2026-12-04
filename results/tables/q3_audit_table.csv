@@ -1,0 +1,11 @@
+column,role,type,n_unique,n_missing,pct_missing,min,median,max,skew,n_extreme_3IQR,notes
+longitude,feature,numeric,844,0,0.0,-124.35,-118.49,-114.31,-0.2978012079524363,0.0,|r|>=0.8 with latitude (0.92)
+latitude,feature,numeric,862,0,0.0,32.54,34.26,41.95,0.4659530037099799,0.0,|r|>=0.8 with longitude (0.92)
+housing_median_age,feature,numeric,52,0,0.0,1.0,29.0,52.0,0.06033063759913685,0.0,1273 rows exactly at max 52
+total_rooms,feature,numeric,5926,0,0.0,2.0,2127.0,39320.0,4.147343450632158,494.0,"|r|>=0.8 with total_bedrooms (0.93), population (0.86), households (0.92)"
+total_bedrooms,feature,numeric,1923,207,1.002906976744186,1.0,435.0,6445.0,3.459546331523342,443.0,"|r|>=0.8 with total_rooms (0.93), population (0.88), households (0.98)"
+population,feature,numeric,3888,0,0.0,3.0,1166.0,35682.0,4.935858226727124,421.0,"|r|>=0.8 with total_rooms (0.86), total_bedrooms (0.88), households (0.91)"
+households,feature,numeric,1815,0,0.0,1.0,409.0,6082.0,3.4104377116671474,415.0,"|r|>=0.8 with total_rooms (0.92), total_bedrooms (0.98), population (0.91)"
+median_income,feature,numeric,12928,0,0.0,0.4999,3.5347999999999997,15.0001,1.6466567021344465,140.0,49 rows exactly at max 15.0001
+median_house_value,target,numeric,3842,0,0.0,14999.0,179700.0,500001.0,0.9777632739098342,0.0,965 rows exactly at max 500001
+ocean_proximity,feature,categorical,5,0,0.0,,,,,,"<1H OCEAN: 9136, INLAND: 6551, NEAR OCEAN: 2658, NEAR BAY: 2290, ISLAND: 5"

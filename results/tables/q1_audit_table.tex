@@ -1,0 +1,30 @@
+\begin{table}
+\label{tab:q1_audit_table}
+\begin{tabular}{lllrrrrrrrrrl}
+\toprule
+column & role & type & n\_unique & n\_NaN & n\_unknown & pct\_unknown & min & median & max & skew & n\_extreme\_3IQR & notes \\
+\midrule
+age & feature & numeric & 78 & 0 & 0 & 0.00 & 17.00 & 38.00 & 98.00 & 0.78 & 4.00 &  \\
+job & feature & categorical & 12 & 0 & 330 & 0.80 & NaN & NaN & NaN & NaN & NaN &  \\
+marital & feature & categorical & 4 & 0 & 80 & 0.19 & NaN & NaN & NaN & NaN & NaN &  \\
+education & feature & categorical & 8 & 0 & 1731 & 4.20 & NaN & NaN & NaN & NaN & NaN & rare levels (<30): illiterate=18 \\
+default & feature & categorical & 3 & 0 & 8597 & 20.87 & NaN & NaN & NaN & NaN & NaN & rare levels (<30): yes=3 \\
+housing & feature & categorical & 3 & 0 & 990 & 2.40 & NaN & NaN & NaN & NaN & NaN &  \\
+loan & feature & categorical & 3 & 0 & 990 & 2.40 & NaN & NaN & NaN & NaN & NaN &  \\
+contact & feature & categorical & 2 & 0 & 0 & 0.00 & NaN & NaN & NaN & NaN & NaN &  \\
+month & feature & categorical & 10 & 0 & 0 & 0.00 & NaN & NaN & NaN & NaN & NaN &  \\
+day\_of\_week & feature & categorical & 5 & 0 & 0 & 0.00 & NaN & NaN & NaN & NaN & NaN &  \\
+duration & excluded (post-outcome) & numeric & 1544 & 0 & 0 & 0.00 & 0.00 & 180.00 & 4918.00 & 3.26 & 1043.00 & known only after call ends; duration=0 rows: 4 \\
+campaign & feature & numeric & 42 & 0 & 0 & 0.00 & 1.00 & 2.00 & 56.00 & 4.76 & 1094.00 &  \\
+pdays & feature & numeric & 27 & 0 & 0 & 0.00 & 0.00 & 999.00 & 999.00 & -4.92 & 0.00 & sentinel 999 in 96.3\% of rows \\
+previous & feature & numeric & 8 & 0 & 0 & 0.00 & 0.00 & 0.00 & 7.00 & 3.83 & 0.00 &  \\
+poutcome & feature & categorical & 3 & 0 & 0 & 0.00 & NaN & NaN & NaN & NaN & NaN &  \\
+emp.var.rate & feature & numeric & 10 & 0 & 0 & 0.00 & -3.40 & 1.10 & 1.40 & -0.72 & 0.00 & |r|>=0.9 with euribor3m, nr.employed \\
+cons.price.idx & feature & numeric & 26 & 0 & 0 & 0.00 & 92.20 & 93.75 & 94.77 & -0.23 & 0.00 &  \\
+cons.conf.idx & feature & numeric & 26 & 0 & 0 & 0.00 & -50.80 & -41.80 & -26.90 & 0.30 & 0.00 &  \\
+euribor3m & feature & numeric & 316 & 0 & 0 & 0.00 & 0.63 & 4.86 & 5.04 & -0.71 & 0.00 & |r|>=0.9 with emp.var.rate, nr.employed \\
+nr.employed & feature & numeric & 11 & 0 & 0 & 0.00 & 4963.60 & 5191.00 & 5228.10 & -1.04 & 0.00 & |r|>=0.9 with emp.var.rate, euribor3m \\
+y & target & categorical & 2 & 0 & 0 & 0.00 & NaN & NaN & NaN & NaN & NaN &  \\
+\bottomrule
+\end{tabular}
+\end{table}

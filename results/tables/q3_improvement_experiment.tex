@@ -1,0 +1,21 @@
+\begin{table}
+\label{tab:q3_improvement_experiment}
+\begin{tabular}{llrrrrrrr}
+\toprule
+learner & variant & cv\_rmse & cv\_rmse\_std & cv\_mae & cv\_r2 & val\_MAE & val\_RMSE & val\_R2 \\
+\midrule
+Ridge (alpha by GCV on train) & baseline & 68537.018 & 1110.903 & 49798.737 & 0.648 & 50404.392 & 69956.361 & 0.632 \\
+Ridge (alpha by GCV on train) & + ratio features & 67961.770 & 1295.723 & 49173.416 & 0.654 & 49405.563 & 68998.924 & 0.642 \\
+Ridge (alpha by GCV on train) & + log1p counts & 66503.294 & 677.379 & 48128.057 & 0.669 & 48665.922 & 68399.418 & 0.648 \\
+Ridge (alpha by GCV on train) & + ratios + log1p counts & 65270.770 & 1141.162 & 47322.548 & 0.681 & 47750.247 & 66698.157 & 0.665 \\
+Ridge (alpha by GCV on train) & log target & 87058.722 & 1861.371 & 51156.353 & 0.433 & 51630.166 & 85043.245 & 0.456 \\
+Ridge (alpha by GCV on train) & ratios + log1p counts + log target & 88537.079 & 9899.715 & 48720.706 & 0.406 & 49023.629 & 81699.957 & 0.498 \\
+Random Forest (max\_features=0.5, min\_samples\_leaf=1) & baseline & 49794.287 & 963.144 & 33065.587 & 0.814 & 32773.987 & 50285.112 & 0.810 \\
+Random Forest (max\_features=0.5, min\_samples\_leaf=1) & + ratio features & 49720.435 & 1324.878 & 33041.964 & 0.815 & 32919.417 & 50224.453 & 0.810 \\
+Random Forest (max\_features=0.5, min\_samples\_leaf=1) & + log1p counts & 49801.471 & 950.259 & 33071.494 & 0.814 & 32754.341 & 50278.654 & 0.810 \\
+Random Forest (max\_features=0.5, min\_samples\_leaf=1) & + ratios + log1p counts & 49711.732 & 1326.792 & 33036.611 & 0.815 & 32919.339 & 50208.643 & 0.810 \\
+Random Forest (max\_features=0.5, min\_samples\_leaf=1) & log target & 51275.204 & 942.040 & 32839.231 & 0.803 & 32533.733 & 51692.815 & 0.799 \\
+Random Forest (max\_features=0.5, min\_samples\_leaf=1) & ratios + log1p counts + log target & 50708.855 & 1202.659 & 32500.364 & 0.807 & 32441.886 & 51319.487 & 0.802 \\
+\bottomrule
+\end{tabular}
+\end{table}

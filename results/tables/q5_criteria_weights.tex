@@ -1,0 +1,14 @@
+\begin{table}
+\label{tab:q5_criteria_weights}
+\begin{tabular}{lrll}
+\toprule
+criterion & weight & direction & source \\
+\midrule
+performance & 0.4000 & higher better & measured: CV Macro-F1 mean (train) \\
+robustness & 0.2000 & higher better & measured: mean Macro-F1 retention, missing client fields (validation) \\
+interpretability & 0.1500 & higher better & judgment (src/q5\_criteria.py) \\
+cost & 0.1500 & lower better & measured: mean of log10 fit s and log10 predict s \\
+implementation\_simplicity & 0.1000 & higher better & judgment (src/q5\_criteria.py) \\
+\bottomrule
+\end{tabular}
+\end{table}

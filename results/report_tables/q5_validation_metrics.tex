@@ -1,0 +1,11 @@
+\begin{tabular}{lrrrrrrrrrrrrr}
+\toprule
+model & accuracy & macro\_f1 & roc\_auc & pr\_auc & precision\_1 & recall\_1 & recall\_0 & TN & FP & FN & TP & fit\_s & predict\_s \\
+\midrule
+Logistic Regression & 0.831 & 0.683 & 0.810 & 0.468 & 0.362 & 0.655 & 0.853 & 6,234 & 1,073 & 320 & 608 & 0.241 & 0.032 \\
+Categorical NB & 0.853 & 0.698 & 0.800 & 0.446 & 0.399 & 0.608 & 0.884 & 6,457 & 850 & 364 & 564 & 0.069 & 0.034 \\
+Random Forest & 0.883 & 0.725 & 0.809 & 0.489 & 0.484 & 0.556 & 0.925 & 6,756 & 551 & 412 & 516 & 5.847 & 0.310 \\
+AdaBoost & 0.880 & 0.711 & 0.796 & 0.414 & 0.469 & 0.513 & 0.926 & 6,769 & 538 & 452 & 476 & 1.333 & 0.117 \\
+Gradient Boosting & 0.845 & 0.700 & 0.823 & 0.492 & 0.389 & 0.664 & 0.868 & 6,340 & 967 & 312 & 616 & 3.080 & 0.045 \\
+\bottomrule
+\end{tabular}

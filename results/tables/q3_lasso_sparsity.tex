@@ -1,0 +1,35 @@
+\begin{table}
+\label{tab:q3_lasso_sparsity}
+\begin{tabular}{rrrl}
+\toprule
+alpha & n\_nonzero & cv\_rmse & zeroed\_features \\
+\midrule
+1 & 12 & 6.848e+04 &  \\
+1.585 & 12 & 6.848e+04 &  \\
+2.512 & 12 & 6.848e+04 &  \\
+3.981 & 12 & 6.848e+04 &  \\
+6.31 & 12 & 6.848e+04 &  \\
+10 & 12 & 6.849e+04 &  \\
+15.85 & 12 & 6.851e+04 &  \\
+25.12 & 12 & 6.854e+04 &  \\
+39.81 & 12 & 6.855e+04 &  \\
+63.1 & 11 & 6.857e+04 & ocean\_proximity\_ISLAND \\
+100 & 11 & 6.857e+04 & ocean\_proximity\_ISLAND \\
+158.5 & 11 & 6.858e+04 & ocean\_proximity\_ISLAND \\
+251.2 & 11 & 6.861e+04 & ocean\_proximity\_ISLAND \\
+398.1 & 10 & 6.867e+04 & ocean\_proximity\_ISLAND, ocean\_proximity\_NEAR BAY \\
+631 & 9 & 6.878e+04 & total\_rooms, ocean\_proximity\_ISLAND, ocean\_proximity\_NEAR BAY \\
+1000 & 9 & 6.903e+04 & total\_rooms, ocean\_proximity\_ISLAND, ocean\_proximity\_NEAR BAY \\
+1585 & 8 & 6.966e+04 & total\_rooms, ocean\_proximity\_ISLAND, ocean\_proximity\_NEAR BAY, ocean\_proximity\_NEAR OCEAN \\
+2512 & 7 & 7.104e+04 & latitude, total\_rooms, ocean\_proximity\_ISLAND, ocean\_proximity\_NEAR BAY, ocean\_proximity\_NEAR OCEAN \\
+3981 & 6 & 7.275e+04 & latitude, total\_rooms, households, ocean\_proximity\_ISLAND, ocean\_proximity\_NEAR BAY, ocean\_proximity\_NEAR OCEAN \\
+6310 & 4 & 7.466e+04 & longitude, latitude, total\_rooms, population, households, ocean\_proximity\_ISLAND, ocean\_proximity\_NEAR BAY, ocean\_proximity\_NEAR OCEAN \\
+1e+04 & 3 & 7.714e+04 & longitude, latitude, total\_rooms, total\_bedrooms, population, households, ocean\_proximity\_ISLAND, ocean\_proximity\_NEAR BAY, ocean\_proximity\_NEAR OCEAN \\
+1.585e+04 & 3 & 8.212e+04 & longitude, latitude, total\_rooms, total\_bedrooms, population, households, ocean\_proximity\_ISLAND, ocean\_proximity\_NEAR BAY, ocean\_proximity\_NEAR OCEAN \\
+2.512e+04 & 1 & 8.754e+04 & longitude, latitude, housing\_median\_age, total\_rooms, total\_bedrooms, population, households, ocean\_proximity\_INLAND, ocean\_proximity\_ISLAND, ocean\_proximity\_NEAR BAY, ocean\_proximity\_NEAR OCEAN \\
+3.981e+04 & 1 & 9.283e+04 & longitude, latitude, housing\_median\_age, total\_rooms, total\_bedrooms, population, households, ocean\_proximity\_INLAND, ocean\_proximity\_ISLAND, ocean\_proximity\_NEAR BAY, ocean\_proximity\_NEAR OCEAN \\
+6.31e+04 & 1 & 1.05e+05 & longitude, latitude, housing\_median\_age, total\_rooms, total\_bedrooms, population, households, ocean\_proximity\_INLAND, ocean\_proximity\_ISLAND, ocean\_proximity\_NEAR BAY, ocean\_proximity\_NEAR OCEAN \\
+1e+05 & 0 & 1.156e+05 & longitude, latitude, housing\_median\_age, total\_rooms, total\_bedrooms, population, households, median\_income, ocean\_proximity\_INLAND, ocean\_proximity\_ISLAND, ocean\_proximity\_NEAR BAY, ocean\_proximity\_NEAR OCEAN \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,11 @@
+\begin{tabular}{l>{\raggedright\arraybackslash}p{11cm}}
+\toprule
+model & params \\
+\midrule
+Logistic Regression & C=1, class\_weight=balanced \\
+Categorical NB & n\_bins=10, alpha=10 \\
+Random Forest & class\_weight=balanced\_subsample, max\_depth=16, max\_features=0.5, min\_samples\_leaf=5 \\
+AdaBoost & class\_weight=balanced, base\_max\_depth=1, learning\_rate=0.1, n\_estimators=100 \\
+Gradient Boosting & class\_weight=balanced, learning\_rate=0.1, max\_depth=4, n\_estimators=100 \\
+\bottomrule
+\end{tabular}

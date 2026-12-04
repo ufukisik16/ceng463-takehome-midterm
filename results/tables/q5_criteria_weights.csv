@@ -1,0 +1,6 @@
+criterion,weight,direction,source
+performance,0.4,higher better,measured: CV Macro-F1 mean (train)
+robustness,0.2,higher better,"measured: mean Macro-F1 retention, missing client fields (validation)"
+interpretability,0.15,higher better,judgment (src/q5_criteria.py)
+cost,0.15,lower better,measured: mean of log10 fit s and log10 predict s
+implementation_simplicity,0.1,higher better,judgment (src/q5_criteria.py)

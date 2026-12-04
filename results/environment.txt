@@ -1,0 +1,12 @@
+Python        : 3.13.18
+Platform      : Linux-6.18.44-fc-v880-x86_64-with-glibc2.39
+Machine       : x86_64
+Processor     : x86_64
+CPU cores     : 2
+RAM           : 7.8 GB
+numpy         : 2.5.3
+pandas        : 3.0.5
+scipy         : 1.18.1
+scikit-learn  : 1.9.1
+matplotlib    : 3.11.2
+Global seed   : 42

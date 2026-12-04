@@ -1,0 +1,15 @@
+\begin{table}
+\label{tab:q1_leakage_demo}
+\begin{tabular}{llrrrrrrr}
+\toprule
+experiment & procedure & roc\_auc\_mean & roc\_auc\_std & pr\_auc\_mean & pr\_auc\_std & macro\_f1\_mean & macro\_f1\_std & seconds \\
+\midrule
+A: real features, duration excluded & VALID & 0.7855 & 0.0114 & 0.4498 & 0.0110 & 0.6468 & 0.0106 & 3.9508 \\
+A: real features + duration (post-outcome leak) & INVALID (demonstration only) & 0.9336 & 0.0037 & 0.5994 & 0.0288 & 0.7359 & 0.0135 & 3.6851 \\
+B: preprocessing fitted inside each CV fold & VALID & 0.7855 & 0.0114 & 0.4498 & 0.0110 & 0.6468 & 0.0106 & 3.5268 \\
+B: preprocessing fitted on all rows before CV & INVALID (demonstration only) & 0.7855 & 0.0114 & 0.4498 & 0.0109 & 0.6461 & 0.0109 & 3.4957 \\
+C: 1000 noise feats, SelectKBest(k=20) inside CV & VALID & 0.5042 & 0.0067 & 0.1153 & 0.0013 & 0.4702 & 0.0000 & 0.3805 \\
+C: 1000 noise feats, SelectKBest(k=20) on all rows & INVALID (demonstration only) & 0.5622 & 0.0149 & 0.1390 & 0.0034 & 0.4702 & 0.0000 & 0.0689 \\
+\bottomrule
+\end{tabular}
+\end{table}

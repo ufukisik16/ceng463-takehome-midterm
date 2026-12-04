@@ -1,0 +1,10 @@
+\begin{tabular}{lr>{\raggedright\arraybackslash}p{10.5cm}}
+\toprule
+model & configs & grid \\
+\midrule
+Dummy (majority) & 1 & strategy ∈ \{most\_frequent\} \\
+Logistic Regression & 12 & C ∈ \{0.001, 0.01, 0.1, 1, 10, 100\}; class\_weight ∈ \{balanced, None\} \\
+Naive Bayes & 17 & clf ∈ \{CategoricalNB, GaussianNB\}; alpha ∈ \{0.01, 0.1, 1.0, 10.0\}; pre ∈ \{categorical-bins, one-hot+scaled\}; n\_bins ∈ \{3, 5, 10\}; var\_smoothing ∈ \{1e-09, 1e-06, 0.001, 0.01, 0.1\} \\
+k-NN & 12 & n\_neighbors ∈ \{1, 5, 15, 31, 51, 101\}; weights ∈ \{uniform, distance\} \\
+\bottomrule
+\end{tabular}

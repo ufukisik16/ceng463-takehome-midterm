@@ -1,0 +1,34 @@
+\begin{tabular}{lllrrrr}
+\toprule
+model & segment & level & n & mean\_residual & MAE & RMSE \\
+\midrule
+Ridge & ocean\_proximity & <1H OCEAN & 1,822 & -542 & 52,253 & 71,591 \\
+Ridge & ocean\_proximity & INLAND & 1,346 & 2,173 & 38,703 & 55,531 \\
+Ridge & ocean\_proximity & NEAR BAY & 448 & 6,352 & 66,576 & 88,387 \\
+Ridge & ocean\_proximity & NEAR OCEAN & 512 & 514 & 60,435 & 79,222 \\
+Ridge & target at cap & no & 3,946 & -3,678 & 46,440 & 62,298 \\
+Ridge & target at cap & yes & 182 & 107,471 & 136,367 & 163,874 \\
+Ridge & median\_income quartile (train edges) & Q1 & 1,013 & 2,969 & 42,020 & 64,712 \\
+Ridge & median\_income quartile (train edges) & Q2 & 1,053 & -2,686 & 48,174 & 67,230 \\
+Ridge & median\_income quartile (train edges) & Q3 & 1,009 & -2,633 & 53,922 & 73,531 \\
+Ridge & median\_income quartile (train edges) & Q4 & 1,053 & 7,146 & 57,331 & 73,864 \\
+Ridge & housing\_median\_age == 52 & no & 3,888 & -145 & 49,191 & 67,905 \\
+Ridge & housing\_median\_age == 52 & yes & 240 & 23,382 & 70,063 & 97,341 \\
+Ridge & total\_bedrooms missing & no & 4,082 & 947 & 50,276 & 69,811 \\
+Ridge & total\_bedrooms missing & yes & 46 & 25,704 & 61,783 & 81,855 \\
+Random Forest & ocean\_proximity & <1H OCEAN & 1,822 & -1,084 & 34,266 & 51,372 \\
+Random Forest & ocean\_proximity & INLAND & 1,346 & 1,323 & 24,648 & 39,588 \\
+Random Forest & ocean\_proximity & NEAR BAY & 448 & 747 & 44,085 & 65,584 \\
+Random Forest & ocean\_proximity & NEAR OCEAN & 512 & 3,769 & 38,929 & 55,783 \\
+Random Forest & target at cap & no & 3,946 & -2,914 & 30,847 & 45,620 \\
+Random Forest & target at cap & yes & 182 & 74,552 & 74,552 & 110,589 \\
+Random Forest & median\_income quartile (train edges) & Q1 & 1,013 & -1,971 & 26,100 & 47,242 \\
+Random Forest & median\_income quartile (train edges) & Q2 & 1,053 & 831 & 30,493 & 48,160 \\
+Random Forest & median\_income quartile (train edges) & Q3 & 1,009 & 361 & 33,549 & 49,050 \\
+Random Forest & median\_income quartile (train edges) & Q4 & 1,053 & 2,686 & 40,733 & 56,044 \\
+Random Forest & housing\_median\_age == 52 & no & 3,888 & 375 & 31,919 & 48,793 \\
+Random Forest & housing\_median\_age == 52 & yes & 240 & 2,556 & 46,621 & 70,166 \\
+Random Forest & total\_bedrooms missing & no & 4,082 & 533 & 32,711 & 50,254 \\
+Random Forest & total\_bedrooms missing & yes & 46 & -2,246 & 38,340 & 52,947 \\
+\bottomrule
+\end{tabular}

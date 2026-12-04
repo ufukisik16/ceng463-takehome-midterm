@@ -1,0 +1,11 @@
+\begin{tabular}{lrll}
+\toprule
+criterion & weight & direction & source \\
+\midrule
+performance & 0.40 & higher better & measured: CV Macro-F1 mean (train) \\
+robustness & 0.20 & higher better & measured: mean Macro-F1 retention, missing client fields (validation) \\
+interpretability & 0.15 & higher better & judgment (src/q5\_criteria.py) \\
+cost & 0.15 & lower better & measured: mean of log10 fit s and log10 predict s \\
+implementation\_simplicity & 0.10 & higher better & judgment (src/q5\_criteria.py) \\
+\bottomrule
+\end{tabular}

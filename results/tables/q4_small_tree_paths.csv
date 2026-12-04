@@ -1,0 +1,9 @@
+leaf,decision_path,predicted,n_train,train_yes_rate,n_val,val_yes_rate
+1,nr.employed <= 5088 AND previously contacted (pdays != 999) AND campaign <= 7.5,yes,757,0.6948480845442536,227,0.7400881057268722
+2,nr.employed <= 5088 AND previously contacted (pdays != 999) AND campaign > 7.5,no,2,0.0,1,0.0
+3,nr.employed <= 5088 AND never contacted before (pdays = 999) AND contact in {cellular},yes,1879,0.37626397019691327,603,0.42786069651741293
+4,nr.employed <= 5088 AND never contacted before (pdays = 999) AND contact in {telephone},yes,355,0.2112676056338028,123,0.2845528455284553
+5,nr.employed > 5088 AND cons.conf.idx <= -46.65 AND default in {no},yes,1425,0.22736842105263158,515,0.21941747572815534
+6,"nr.employed > 5088 AND cons.conf.idx <= -46.65 AND default in {unknown, yes}",no,215,0.05116279069767442,77,0.05194805194805195
+7,nr.employed > 5088 AND cons.conf.idx > -46.65 AND cons.price.idx <= 93.96,no,12809,0.06877976422827699,4205,0.06492271105826397
+8,nr.employed > 5088 AND cons.conf.idx > -46.65 AND cons.price.idx > 93.96,no,7263,0.03566019551149663,2484,0.030998389694041867

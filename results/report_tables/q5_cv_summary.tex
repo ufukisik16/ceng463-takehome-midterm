@@ -1,0 +1,11 @@
+\begin{tabular}{llrrllrr}
+\toprule
+model & CV Macro-F1 & fold min & fold max & CV ROC-AUC & CV PR-AUC & pooled OOF Macro-F1 & |diff| vs Q2/Q4 \\
+\midrule
+Logistic Regression & 0.668 ± 0.009 & 0.659 & 0.682 & 0.786 ± 0.012 & 0.446 ± 0.013 & 0.668 & 0.000 \\
+Categorical NB & 0.684 ± 0.012 & 0.670 & 0.701 & 0.777 ± 0.015 & 0.407 ± 0.022 & 0.684 & 0.000 \\
+Random Forest & 0.710 ± 0.010 & 0.700 & 0.727 & 0.788 ± 0.012 & 0.454 ± 0.017 & 0.710 & 0.000 \\
+AdaBoost & 0.694 ± 0.010 & 0.681 & 0.708 & 0.769 ± 0.016 & 0.372 ± 0.030 & 0.694 & 0.000 \\
+Gradient Boosting & 0.681 ± 0.011 & 0.666 & 0.699 & 0.791 ± 0.014 & 0.463 ± 0.017 & 0.681 & 0.000 \\
+\bottomrule
+\end{tabular}

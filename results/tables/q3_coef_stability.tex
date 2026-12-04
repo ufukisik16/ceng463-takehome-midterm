@@ -1,0 +1,45 @@
+\begin{table}
+\label{tab:q3_coef_stability}
+\begin{tabular}{llrrrrr}
+\toprule
+feature & model & mean & std & cv\_pct & pct\_zero & pct\_sign\_flip \\
+\midrule
+longitude & OLS & -53010.9 & 2557.7 & 4.8 & 0.0 & 0.0 \\
+latitude & OLS & -53559.1 & 2572.8 & 4.8 & 0.0 & 0.0 \\
+housing\_median\_age & OLS & 13410.4 & 889.4 & 6.6 & 0.0 & 0.0 \\
+total\_rooms & OLS & -8811.0 & 2917.6 & 33.1 & 0.0 & 0.0 \\
+total\_bedrooms & OLS & 29677.2 & 5224.3 & 17.6 & 0.0 & 0.0 \\
+population & OLS & -49595.4 & 2722.1 & 5.5 & 0.0 & 0.0 \\
+households & OLS & 34105.8 & 5356.6 & 15.7 & 0.0 & 0.0 \\
+median\_income & OLS & 73354.4 & 1094.6 & 1.5 & 0.0 & 0.0 \\
+ocean\_proximity\_INLAND & OLS & -40619.5 & 2217.1 & 5.5 & 0.0 & 0.0 \\
+ocean\_proximity\_ISLAND & OLS & 179630.3 & 33376.7 & 18.6 & 0.0 & 0.0 \\
+ocean\_proximity\_NEAR BAY & OLS & -6908.8 & 2545.3 & 36.8 & 0.0 & 0.0 \\
+ocean\_proximity\_NEAR OCEAN & OLS & 4256.4 & 2450.4 & 57.6 & 0.0 & 2.0 \\
+longitude & Ridge & -53006.7 & 2555.4 & 4.8 & 0.0 & 0.0 \\
+latitude & Ridge & -53556.7 & 2570.5 & 4.8 & 0.0 & 0.0 \\
+housing\_median\_age & Ridge & 13412.2 & 889.1 & 6.6 & 0.0 & 0.0 \\
+total\_rooms & Ridge & -8802.6 & 2916.7 & 33.1 & 0.0 & 0.0 \\
+total\_bedrooms & Ridge & 29684.2 & 5221.4 & 17.6 & 0.0 & 0.0 \\
+population & Ridge & -49591.9 & 2721.4 & 5.5 & 0.0 & 0.0 \\
+households & Ridge & 34086.7 & 5353.7 & 15.7 & 0.0 & 0.0 \\
+median\_income & Ridge & 73350.2 & 1094.4 & 1.5 & 0.0 & 0.0 \\
+ocean\_proximity\_INLAND & Ridge & -40625.5 & 2216.0 & 5.5 & 0.0 & 0.0 \\
+ocean\_proximity\_ISLAND & Ridge & 170077.2 & 32016.0 & 18.8 & 0.0 & 0.0 \\
+ocean\_proximity\_NEAR BAY & Ridge & -6909.4 & 2544.6 & 36.8 & 0.0 & 0.0 \\
+ocean\_proximity\_NEAR OCEAN & Ridge & 4252.3 & 2450.0 & 57.6 & 0.0 & 2.0 \\
+longitude & Lasso & -52943.1 & 2557.0 & 4.8 & 0.0 & 0.0 \\
+latitude & Lasso & -53503.3 & 2572.2 & 4.8 & 0.0 & 0.0 \\
+housing\_median\_age & Lasso & 13408.8 & 889.1 & 6.6 & 0.0 & 0.0 \\
+total\_rooms & Lasso & -8727.3 & 2916.5 & 33.4 & 0.0 & 0.0 \\
+total\_bedrooms & Lasso & 29624.1 & 5221.6 & 17.6 & 0.0 & 0.0 \\
+population & Lasso & -49565.6 & 2720.8 & 5.5 & 0.0 & 0.0 \\
+households & Lasso & 34047.2 & 5353.9 & 15.7 & 0.0 & 0.0 \\
+median\_income & Lasso & 73331.9 & 1094.3 & 1.5 & 0.0 & 0.0 \\
+ocean\_proximity\_INLAND & Lasso & -40654.4 & 2216.9 & 5.5 & 0.0 & 0.0 \\
+ocean\_proximity\_ISLAND & Lasso & 163657.6 & 35465.1 & 21.7 & 0.0 & 0.0 \\
+ocean\_proximity\_NEAR BAY & Lasso & -6838.6 & 2545.1 & 37.2 & 0.0 & 0.0 \\
+ocean\_proximity\_NEAR OCEAN & Lasso & 4239.5 & 2446.7 & 57.7 & 0.0 & 2.0 \\
+\bottomrule
+\end{tabular}
+\end{table}

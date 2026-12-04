@@ -1,0 +1,12 @@
+\begin{tabular}{lr>{\raggedright\arraybackslash}p{10.5cm}}
+\toprule
+model & configs & grid \\
+\midrule
+Dummy (mean) & 1 & strategy ∈ \{mean\} \\
+OLS & 1 & fit\_intercept ∈ \{True\} \\
+Ridge & 33 & alpha ∈ \{0.001, 0.001778, 0.003162, 0.005623, 0.01, 0.01778, 0.03162, 0.05623, 0.1, 0.1778, 0.3162, 0.5623, 1, 1.778, 3.162, 5.623, 10, 17.78, 31.62, 56.23, 100, 177.8, 316.2, 562.3, 1000, 1778, 3162, 5623, 1e+04, 1.778e+04, 3.162e+04, 5.623e+04, 1e+05\} \\
+Lasso & 26 & alpha ∈ \{1, 1.585, 2.512, 3.981, 6.31, 10, 15.85, 25.12, 39.81, 63.1, 100, 158.5, 251.2, 398.1, 631, 1000, 1585, 2512, 3981, 6310, 1e+04, 1.585e+04, 2.512e+04, 3.981e+04, 6.31e+04, 1e+05\} \\
+Decision Tree & 45 & max\_depth ∈ \{2, 4, 6, 8, 10, 12, 15, 20, None\}; min\_samples\_leaf ∈ \{1, 5, 10, 20, 50\} \\
+Random Forest & 9 & max\_features ∈ \{0.33, 0.5, 1\}; min\_samples\_leaf ∈ \{1, 3, 5\} \\
+\bottomrule
+\end{tabular}

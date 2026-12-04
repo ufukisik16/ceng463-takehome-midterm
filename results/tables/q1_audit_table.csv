@@ -1,0 +1,22 @@
+column,role,type,n_unique,n_NaN,n_unknown,pct_unknown,min,median,max,skew,n_extreme_3IQR,notes
+age,feature,numeric,78,0,0,0.0,17.0,38.0,98.0,0.7846968157646645,4.0,
+job,feature,categorical,12,0,330,0.8012042342429834,,,,,,
+marital,feature,categorical,4,0,80,0.1942313295134505,,,,,,
+education,feature,categorical,8,0,1731,4.202680392347285,,,,,,rare levels (<30): illiterate=18
+default,feature,categorical,3,0,8597,20.872584247839175,,,,,,rare levels (<30): yes=3
+housing,feature,categorical,3,0,990,2.40361270272895,,,,,,
+loan,feature,categorical,3,0,990,2.40361270272895,,,,,,
+contact,feature,categorical,2,0,0,0.0,,,,,,
+month,feature,categorical,10,0,0,0.0,,,,,,
+day_of_week,feature,categorical,5,0,0,0.0,,,,,,
+duration,excluded (post-outcome),numeric,1544,0,0,0.0,0.0,180.0,4918.0,3.263141255262832,1043.0,known only after call ends; duration=0 rows: 4
+campaign,feature,numeric,42,0,0,0.0,1.0,2.0,56.0,4.762506697067009,1094.0,
+pdays,feature,numeric,27,0,0,0.0,0.0,999.0,999.0,-4.922189916418162,0.0,sentinel 999 in 96.3% of rows
+previous,feature,numeric,8,0,0,0.0,0.0,0.0,7.0,3.8320422428611836,0.0,
+poutcome,feature,categorical,3,0,0,0.0,,,,,,
+emp.var.rate,feature,numeric,10,0,0,0.0,-3.4,1.1,1.4,-0.7240955492472556,0.0,"|r|>=0.9 with euribor3m, nr.employed"
+cons.price.idx,feature,numeric,26,0,0,0.0,92.201,93.749,94.767,-0.23088765135788006,0.0,
+cons.conf.idx,feature,numeric,26,0,0,0.0,-50.8,-41.8,-26.9,0.30317985874819237,0.0,
+euribor3m,feature,numeric,316,0,0,0.0,0.634,4.857,5.045,-0.7091879563778298,0.0,"|r|>=0.9 with emp.var.rate, nr.employed"
+nr.employed,feature,numeric,11,0,0,0.0,4963.6,5191.0,5228.1,-1.044262407089151,0.0,"|r|>=0.9 with emp.var.rate, euribor3m"
+y,target,categorical,2,0,0,0.0,,,,,,

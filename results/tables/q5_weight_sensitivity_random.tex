@@ -1,0 +1,13 @@
+\begin{table}
+\label{tab:q5_weight_sensitivity_random}
+\begin{tabular}{llrrrrrr}
+\toprule
+weight\_distribution & normalisation & draws & win\_share\_Logistic Regression & win\_share\_Categorical NB & win\_share\_Random Forest & win\_share\_AdaBoost & win\_share\_Gradient Boosting \\
+\midrule
+uniform simplex (Dirichlet 1) & minmax & 10000 & 0.2919 & 0.4522 & 0.2178 & 0.0381 & 0.0000 \\
+uniform simplex (Dirichlet 1) & rank & 10000 & 0.2139 & 0.5253 & 0.1464 & 0.1144 & 0.0000 \\
+around base weights (Dirichlet 20·w) & minmax & 10000 & 0.0063 & 0.3712 & 0.6134 & 0.0091 & 0.0000 \\
+around base weights (Dirichlet 20·w) & rank & 10000 & 0.0012 & 0.4463 & 0.3780 & 0.1745 & 0.0000 \\
+\bottomrule
+\end{tabular}
+\end{table}

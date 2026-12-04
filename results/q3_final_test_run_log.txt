@@ -1,0 +1,56 @@
+[Q3] train=12384 val=4128 test=4128 (test unused)
+[Q3a] audit + split
+partition     n  pct   target_mean  target_median    target_std  pct_at_cap  n_missing_bedrooms
+    train 12384 60.0 206930.281573       179700.0 115649.998778    4.909561                 120
+      val  4128 20.0 206756.293362       179700.0 115326.210809    4.408915                  46
+     test  4128 20.0 206731.946463       179750.0 114726.727802    4.239341                  41
+[Q3b] tuning (5-fold KFold CV on train, select by RMSE)
+  Dummy (mean)    CV RMSE=115,644  [strategy=mean]  (1s)
+  OLS             CV RMSE=68,485  [fit_intercept=True]  (0s)
+  Ridge           CV RMSE=68,482  [alpha=0.1778]  (3s)
+  Lasso           CV RMSE=68,482  [alpha=3.981]  (3s)
+  Decision Tree   CV RMSE=60,337  [max_depth=15, min_samples_leaf=20]  (9s)
+  Random Forest   CV RMSE=49,794  [max_features=0.5, min_samples_leaf=1]  (136s)
+        model    train_RMSE      val_MAE      val_RMSE    val_R2
+ Dummy (mean) 115645.329353 91190.383191 115312.372448 -0.000002
+          OLS  68346.837399 50403.735457  69956.570675  0.631951
+        Ridge  68346.982382 50404.392283  69956.360823  0.631953
+        Lasso  68347.208420 50403.243760  69953.798229  0.631980
+Decision Tree  50315.431906 39600.789773  59769.643473  0.731335
+Random Forest  18162.951810 32773.986816  50285.111919  0.809836
+[Q3c] complexity curves
+    poly deg=1 OLS                            train=68,347 val=69,957
+    poly deg=1 Ridge (alpha by GCV on train)  train=68,348 val=69,937
+    poly deg=2 OLS                            train=61,215 val=64,726
+    poly deg=2 Ridge (alpha by GCV on train)  train=62,112 val=65,682
+    poly deg=3 OLS                            train=53,773 val=67,433
+    poly deg=3 Ridge (alpha by GCV on train)  train=57,213 val=61,310
+    poly deg=4 OLS                            train=48,094 val=318,752
+    poly deg=4 Ridge (alpha by GCV on train)  train=51,824 val=63,676
+[Q3d] regularization
+model                          alpha_grid  best_alpha  best_cv_rmse  best_cv_rmse_std  one_se_alpha  cv_rmse_at_one_se
+Ridge logspace [0.001, 100000], 33 values    0.177828  68481.618444       1195.037972    316.227766       68971.739216
+Lasso     logspace [1, 100000], 26 values    3.981072  68481.643544       1194.428784    630.957344       68784.033215
+[Q3e] residual analysis
+  finalized candidate (best CV RMSE): Random Forest; best linear: Ridge
+[Q3] controlled improvement experiment
+    Ridge (alpha  baseline                             CV RMSE=68,537  val RMSE=69,956
+    Ridge (alpha  + ratio features                     CV RMSE=67,962  val RMSE=68,999
+    Ridge (alpha  + log1p counts                       CV RMSE=66,503  val RMSE=68,399
+    Ridge (alpha  + ratios + log1p counts              CV RMSE=65,271  val RMSE=66,698
+    Ridge (alpha  log target                           CV RMSE=87,059  val RMSE=85,043
+    Ridge (alpha  ratios + log1p counts + log target   CV RMSE=88,537  val RMSE=81,700
+    Random Forest baseline                             CV RMSE=49,794  val RMSE=50,285
+    Random Forest + ratio features                     CV RMSE=49,720  val RMSE=50,224
+    Random Forest + log1p counts                       CV RMSE=49,801  val RMSE=50,279
+    Random Forest + ratios + log1p counts              CV RMSE=49,712  val RMSE=50,209
+    Random Forest log target                           CV RMSE=51,275  val RMSE=51,693
+    Random Forest ratios + log1p counts + log target   CV RMSE=50,709  val RMSE=51,319
+[Q3] FINAL test evaluation (frozen models)
+        model     test_MAE     test_RMSE   test_R2
+ Dummy (mean) 90801.587982 114713.002255 -0.000003
+          OLS 49591.542141  68821.679309  0.640063
+        Ridge 49590.383753  68817.772146  0.640104
+        Lasso 49590.289155  68815.168787  0.640131
+Decision Tree 39745.204981  58526.457984  0.739696
+Random Forest 32249.702813  48397.312778  0.822001

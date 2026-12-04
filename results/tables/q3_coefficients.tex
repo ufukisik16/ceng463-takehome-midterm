@@ -1,0 +1,25 @@
+\begin{table}
+\label{tab:q3_coefficients}
+\begin{tabular}{lrrrr}
+\toprule
+feature & OLS & Ridge (CV-best) & Lasso (CV-best) & Lasso (1-SE) \\
+\midrule
+longitude & -52945.5 & -52942.4 & -52879.1 & -39244.2 \\
+latitude & -53474.1 & -53472.9 & -53419.6 & -40199.0 \\
+housing\_median\_age & 13422.0 & 13423.9 & 13420.5 & 13091.4 \\
+total\_rooms & -8831.3 & -8822.9 & -8748.7 & -0.0 \\
+total\_bedrooms & 29613.8 & 29621.7 & 29562.7 & 21423.6 \\
+population & -49527.2 & -49523.9 & -49498.1 & -43696.0 \\
+households & 34184.3 & 34164.4 & 34125.4 & 28124.0 \\
+median\_income & 73378.2 & 73373.9 & 73355.9 & 71320.5 \\
+ocean\_proximity\_INLAND & -40685.1 & -40690.8 & -40719.9 & -47673.5 \\
+ocean\_proximity\_ISLAND & 183827.6 & 175991.0 & 171510.7 & 0.0 \\
+ocean\_proximity\_NEAR BAY & -6803.0 & -6803.9 & -6733.9 & -0.0 \\
+ocean\_proximity\_NEAR OCEAN & 3884.2 & 3879.6 & 3865.3 & 2107.0 \\
+(intercept) & 220021.3 & 220026.4 & 220030.8 & 221745.2 \\
+L1 norm & 550576.3 & 542711.2 & 537839.7 & 306879.1 \\
+L2 norm & 226523.6 & 220207.2 & 216588.3 & 117688.3 \\
+n zero coefficients & 0.0 & 0.0 & 0.0 & 3.0 \\
+\bottomrule
+\end{tabular}
+\end{table}

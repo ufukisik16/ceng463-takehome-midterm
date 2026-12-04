@@ -1,0 +1,18 @@
+{
+  "Dummy (majority)": {
+    "params": "strategy=most_frequent",
+    "cv_macro_f1": 0.4701567746546166
+  },
+  "Logistic Regression": {
+    "params": "C=1, class_weight=balanced",
+    "cv_macro_f1": 0.6677529677575186
+  },
+  "Naive Bayes": {
+    "params": "clf=CategoricalNB, alpha=10.0, pre=categorical-bins, n_bins=10",
+    "cv_macro_f1": 0.6839920893842322
+  },
+  "k-NN": {
+    "params": "n_neighbors=5, weights=uniform",
+    "cv_macro_f1": 0.6496332019718714
+  }
+}

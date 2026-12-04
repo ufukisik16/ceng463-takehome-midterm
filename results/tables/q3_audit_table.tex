@@ -1,0 +1,19 @@
+\begin{table}
+\label{tab:q3_audit_table}
+\begin{tabular}{lllrrrrrrrrl}
+\toprule
+column & role & type & n\_unique & n\_missing & pct\_missing & min & median & max & skew & n\_extreme\_3IQR & notes \\
+\midrule
+longitude & feature & numeric & 844 & 0 & 0.000 & -124.350 & -118.490 & -114.310 & -0.298 & 0.000 & |r|>=0.8 with latitude (0.92) \\
+latitude & feature & numeric & 862 & 0 & 0.000 & 32.540 & 34.260 & 41.950 & 0.466 & 0.000 & |r|>=0.8 with longitude (0.92) \\
+housing\_median\_age & feature & numeric & 52 & 0 & 0.000 & 1.000 & 29.000 & 52.000 & 0.060 & 0.000 & 1273 rows exactly at max 52 \\
+total\_rooms & feature & numeric & 5926 & 0 & 0.000 & 2.000 & 2127.000 & 39320.000 & 4.147 & 494.000 & |r|>=0.8 with total\_bedrooms (0.93), population (0.86), households (0.92) \\
+total\_bedrooms & feature & numeric & 1923 & 207 & 1.003 & 1.000 & 435.000 & 6445.000 & 3.460 & 443.000 & |r|>=0.8 with total\_rooms (0.93), population (0.88), households (0.98) \\
+population & feature & numeric & 3888 & 0 & 0.000 & 3.000 & 1166.000 & 35682.000 & 4.936 & 421.000 & |r|>=0.8 with total\_rooms (0.86), total\_bedrooms (0.88), households (0.91) \\
+households & feature & numeric & 1815 & 0 & 0.000 & 1.000 & 409.000 & 6082.000 & 3.410 & 415.000 & |r|>=0.8 with total\_rooms (0.92), total\_bedrooms (0.98), population (0.91) \\
+median\_income & feature & numeric & 12928 & 0 & 0.000 & 0.500 & 3.535 & 15.000 & 1.647 & 140.000 & 49 rows exactly at max 15.0001 \\
+median\_house\_value & target & numeric & 3842 & 0 & 0.000 & 14999.000 & 179700.000 & 500001.000 & 0.978 & 0.000 & 965 rows exactly at max 500001 \\
+ocean\_proximity & feature & categorical & 5 & 0 & 0.000 & NaN & NaN & NaN & NaN & NaN & <1H OCEAN: 9136, INLAND: 6551, NEAR OCEAN: 2658, NEAR BAY: 2290, ISLAND: 5 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,16 @@
+\begin{tabular}{lllrrrrrrr>{\raggedright\arraybackslash}p{4.6cm}}
+\toprule
+column & role & type & n\_unique & n\_missing & min & median & max & skew & n\_extreme\_3IQR & notes \\
+\midrule
+longitude & feature & numeric & 844 & 0 & -124.35 & -118.49 & -114.31 & -0.30 & 0.00 & |r|$\ge$0.8 with latitude (0.92) \\
+latitude & feature & numeric & 862 & 0 & 32.54 & 34.26 & 41.95 & 0.47 & 0.00 & |r|$\ge$0.8 with longitude (0.92) \\
+housing\_median\_age & feature & numeric & 52 & 0 & 1.00 & 29.00 & 52.00 & 0.06 & 0.00 & 1273 rows exactly at max 52 \\
+total\_rooms & feature & numeric & 5,926 & 0 & 2.00 & 2,127 & 39,320 & 4.15 & 494.00 & |r|$\ge$0.8 with total\_bedrooms (0.93), population (0.86), households (0.92) \\
+total\_bedrooms & feature & numeric & 1,923 & 207 & 1.00 & 435.00 & 6,445 & 3.46 & 443.00 & |r|$\ge$0.8 with total\_rooms (0.93), population (0.88), households (0.98) \\
+population & feature & numeric & 3,888 & 0 & 3.00 & 1,166 & 35,682 & 4.94 & 421.00 & |r|$\ge$0.8 with total\_rooms (0.86), total\_bedrooms (0.88), households (0.91) \\
+households & feature & numeric & 1,815 & 0 & 1.00 & 409.00 & 6,082 & 3.41 & 415.00 & |r|$\ge$0.8 with total\_rooms (0.92), total\_bedrooms (0.98), population (0.91) \\
+median\_income & feature & numeric & 12,928 & 0 & 0.50 & 3.53 & 15.00 & 1.65 & 140.00 & 49 rows exactly at max 15.0001 \\
+median\_house\_value & target & numeric & 3,842 & 0 & 14,999 & 179,700 & 500,001 & 0.98 & 0.00 & 965 rows exactly at max 500001 \\
+ocean\_proximity & feature & categorical & 5 & 0 & -- & -- & -- & -- & -- & <1H OCEAN: 9136, INLAND: 6551, NEAR OCEAN: 2658, NEAR BAY: 2290, ISLAND: 5 \\
+\bottomrule
+\end{tabular}

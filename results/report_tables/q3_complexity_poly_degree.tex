@@ -1,0 +1,14 @@
+\begin{tabular}{lrrrrrr}
+\toprule
+model & degree & n\_features & alpha & train\_rmse & val\_rmse & fit\_s \\
+\midrule
+OLS & 1 & 12 & -- & 68,347 & 69,957 & 0.02 \\
+Ridge (alpha by GCV on train) & 1 & 12 & 10.00 & 68,348 & 69,937 & 0.04 \\
+OLS & 2 & 90 & -- & 61,215 & 64,726 & 0.07 \\
+Ridge (alpha by GCV on train) & 2 & 90 & 56.23 & 62,112 & 65,682 & 0.30 \\
+OLS & 3 & 454 & -- & 53,773 & 67,433 & 0.42 \\
+Ridge (alpha by GCV on train) & 3 & 454 & 100.00 & 57,213 & 61,310 & 5.08 \\
+OLS & 4 & 1,819 & -- & 48,094 & 318,752 & 5.37 \\
+Ridge (alpha by GCV on train) & 4 & 1,819 & 10.00 & 51,824 & 63,676 & 86.63 \\
+\bottomrule
+\end{tabular}

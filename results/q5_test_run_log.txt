@@ -1,0 +1,7 @@
+[Q5e] FINAL TEST - frozen selection: Random Forest  (test n=8236)
+              model  selected  accuracy  macro_f1  roc_auc   pr_auc  precision_0  recall_0
+Logistic Regression     False  0.832443  0.679645 0.790663 0.438645     0.948005  0.858238
+     Categorical NB     False  0.850656  0.692564 0.784027 0.417135     0.944688  0.883415
+      Random Forest      True  0.874575  0.708195 0.788242 0.461412     0.938995  0.918309
+           AdaBoost     False  0.868261  0.690597 0.772335 0.386780     0.934021  0.916256
+  Gradient Boosting     False  0.836814  0.684347 0.794298 0.461601     0.948286  0.863164

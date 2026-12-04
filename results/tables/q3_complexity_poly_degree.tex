@@ -1,0 +1,17 @@
+\begin{table}
+\label{tab:q3_complexity_poly_degree}
+\begin{tabular}{lrrrrrr}
+\toprule
+model & degree & n\_features & alpha & train\_rmse & val\_rmse & fit\_s \\
+\midrule
+OLS & 1 & 12 & NaN & 68346.837 & 69956.571 & 0.019 \\
+Ridge (alpha by GCV on train) & 1 & 12 & 10.000 & 68347.930 & 69937.189 & 0.038 \\
+OLS & 2 & 90 & NaN & 61214.563 & 64726.097 & 0.073 \\
+Ridge (alpha by GCV on train) & 2 & 90 & 56.234 & 62111.669 & 65682.133 & 0.300 \\
+OLS & 3 & 454 & NaN & 53773.232 & 67432.930 & 0.424 \\
+Ridge (alpha by GCV on train) & 3 & 454 & 100.000 & 57212.578 & 61310.342 & 5.082 \\
+OLS & 4 & 1819 & NaN & 48093.731 & 318751.641 & 5.368 \\
+Ridge (alpha by GCV on train) & 4 & 1819 & 10.000 & 51824.438 & 63676.371 & 86.629 \\
+\bottomrule
+\end{tabular}
+\end{table}

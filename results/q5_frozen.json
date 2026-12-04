@@ -1,0 +1,49 @@
+{
+  "written_utc": "2026-12-03T07:25:35+00:00",
+  "confirmed": true,
+  "selection_rule": "highest weighted multi-criteria score (src/q5_criteria.py WEIGHTS, min-max normalisation); ties -> higher CV Macro-F1. All candidates use threshold 0.5.",
+  "selected_model": "Random Forest",
+  "top2_by_cv": [
+    "Random Forest",
+    "AdaBoost"
+  ],
+  "fingerprint": "fa5bef25f1589447491cdc3ee72353150f7a13446c52afe49de5fa2379ba2e1b",
+  "inputs": {
+    "criteria_file": "bef239be8f0b76a8f9f9a0d08b0d62fb70c1bb8c12e9559f689c63812bfa7575",
+    "candidates": {
+      "Logistic Regression": "C=1, class_weight=balanced",
+      "Categorical NB": "n_bins=10, alpha=10",
+      "Random Forest": "class_weight=balanced_subsample, max_depth=16, max_features=0.5, min_samples_leaf=5",
+      "AdaBoost": "class_weight=balanced, base_max_depth=1, learning_rate=0.1, n_estimators=100",
+      "Gradient Boosting": "class_weight=balanced, learning_rate=0.1, max_depth=4, n_estimators=100"
+    },
+    "q2_best": "11c3f5a2eb76a624a99bb45dc0e47e3a483eb0ddc95ffc4c2b176033423c9b18",
+    "q4_best": "d03dd2cd2f44a6b9b7f16eadc33ad71008ec637c4667da076d14df1de23c58bd",
+    "severities_noise": [
+      0.0,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "missing_rates": [
+      0.0,
+      0.1,
+      0.2,
+      0.4,
+      0.6
+    ],
+    "client_fields": [
+      "age",
+      "job",
+      "marital",
+      "education",
+      "default",
+      "housing",
+      "loan"
+    ],
+    "n_draws": 5,
+    "n_boot": 2000,
+    "seed": 42
+  }
+}

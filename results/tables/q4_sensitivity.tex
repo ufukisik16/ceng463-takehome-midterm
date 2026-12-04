@@ -1,0 +1,49 @@
+\begin{table}
+\label{tab:q4_sensitivity}
+\begin{tabular}{lllrrrrrr}
+\toprule
+sweep & model & setting & cv\_macro\_f1 & cv\_macro\_f1\_std & fit\_s & val\_macro\_f1 & val\_recall\_1 & val\_roc\_auc \\
+\midrule
+S1 encoding & Decision Tree & ordinal codes & 0.6874 & 0.0141 & 0.0739 & 0.7064 & 0.6131 & 0.7915 \\
+S1 encoding & Decision Tree & one-hot & 0.6853 & 0.0107 & 0.1053 & 0.7064 & 0.6131 & 0.7915 \\
+S2 model seed & Decision Tree & seed=0 & NaN & NaN & 0.0665 & 0.7064 & 0.6131 & 0.7915 \\
+S2 model seed & Decision Tree & seed=1 & NaN & NaN & 0.0652 & 0.7064 & 0.6131 & 0.7915 \\
+S2 model seed & Decision Tree & seed=2 & NaN & NaN & 0.0657 & 0.7064 & 0.6131 & 0.7915 \\
+S2 model seed & Decision Tree & seed=3 & NaN & NaN & 0.0635 & 0.7064 & 0.6131 & 0.7915 \\
+S2 model seed & Decision Tree & seed=4 & NaN & NaN & 0.0846 & 0.7064 & 0.6131 & 0.7915 \\
+S2 model seed & Decision Tree & seed=42 & NaN & NaN & 0.0623 & 0.7064 & 0.6131 & 0.7915 \\
+S3 class weighting & Decision Tree & class\_weight=None & 0.6236 & 0.0103 & 0.0670 & 0.6155 & 0.1756 & 0.7726 \\
+S3 class weighting & Decision Tree & class\_weight=balanced & 0.6874 & 0.0141 & 0.0952 & 0.7064 & 0.6131 & 0.7915 \\
+S1 encoding & Random Forest & ordinal codes & 0.7098 & 0.0102 & 5.8054 & 0.7254 & 0.5560 & 0.8088 \\
+S1 encoding & Random Forest & one-hot & 0.7075 & 0.0094 & 8.5538 & 0.7263 & 0.5700 & 0.8088 \\
+S2 model seed & Random Forest & seed=0 & NaN & NaN & 5.4763 & 0.7217 & 0.5485 & 0.8079 \\
+S2 model seed & Random Forest & seed=1 & NaN & NaN & 5.4182 & 0.7223 & 0.5496 & 0.8085 \\
+S2 model seed & Random Forest & seed=2 & NaN & NaN & 5.6088 & 0.7233 & 0.5496 & 0.8093 \\
+S2 model seed & Random Forest & seed=3 & NaN & NaN & 5.6215 & 0.7212 & 0.5506 & 0.8083 \\
+S2 model seed & Random Forest & seed=4 & NaN & NaN & 5.5508 & 0.7204 & 0.5442 & 0.8092 \\
+S2 model seed & Random Forest & seed=42 & NaN & NaN & 5.3083 & 0.7254 & 0.5560 & 0.8088 \\
+S3 class weighting & Random Forest & class\_weight=None & 0.6607 & 0.0071 & 5.2360 & 0.6674 & 0.2694 & 0.8100 \\
+S3 class weighting & Random Forest & class\_weight=balanced\_subsample & 0.7098 & 0.0102 & 5.2741 & 0.7254 & 0.5560 & 0.8088 \\
+S1 encoding & AdaBoost & ordinal codes & 0.6941 & 0.0101 & 1.0348 & 0.7110 & 0.5129 & 0.7959 \\
+S1 encoding & AdaBoost & one-hot & 0.6943 & 0.0100 & 1.8063 & 0.7110 & 0.5129 & 0.7959 \\
+S2 model seed & AdaBoost & seed=0 & NaN & NaN & 1.0582 & 0.7110 & 0.5129 & 0.7959 \\
+S2 model seed & AdaBoost & seed=1 & NaN & NaN & 1.0501 & 0.7110 & 0.5129 & 0.7959 \\
+S2 model seed & AdaBoost & seed=2 & NaN & NaN & 1.0429 & 0.7110 & 0.5129 & 0.7959 \\
+S2 model seed & AdaBoost & seed=3 & NaN & NaN & 1.0422 & 0.7110 & 0.5129 & 0.7959 \\
+S2 model seed & AdaBoost & seed=4 & NaN & NaN & 1.1276 & 0.7110 & 0.5129 & 0.7959 \\
+S2 model seed & AdaBoost & seed=42 & NaN & NaN & 1.0673 & 0.7110 & 0.5129 & 0.7959 \\
+S3 class weighting & AdaBoost & class\_weight=None & 0.6156 & 0.0110 & 1.0739 & 0.6094 & 0.1670 & 0.7981 \\
+S3 class weighting & AdaBoost & class\_weight=balanced & 0.6941 & 0.0101 & 1.1360 & 0.7110 & 0.5129 & 0.7959 \\
+S1 encoding & Gradient Boosting & ordinal codes & 0.6806 & 0.0107 & 3.1618 & 0.6995 & 0.6638 & 0.8233 \\
+S1 encoding & Gradient Boosting & one-hot & 0.6787 & 0.0081 & 5.2361 & 0.6951 & 0.6649 & 0.8196 \\
+S2 model seed & Gradient Boosting & seed=0 & NaN & NaN & 3.2388 & 0.6996 & 0.6638 & 0.8233 \\
+S2 model seed & Gradient Boosting & seed=1 & NaN & NaN & 3.1531 & 0.6996 & 0.6638 & 0.8230 \\
+S2 model seed & Gradient Boosting & seed=2 & NaN & NaN & 2.9244 & 0.6995 & 0.6638 & 0.8235 \\
+S2 model seed & Gradient Boosting & seed=3 & NaN & NaN & 3.0756 & 0.6996 & 0.6638 & 0.8233 \\
+S2 model seed & Gradient Boosting & seed=4 & NaN & NaN & 3.1377 & 0.6995 & 0.6638 & 0.8231 \\
+S2 model seed & Gradient Boosting & seed=42 & NaN & NaN & 3.2399 & 0.6995 & 0.6638 & 0.8233 \\
+S3 class weighting & Gradient Boosting & class\_weight=None & 0.6560 & 0.0047 & 3.8829 & 0.6532 & 0.2414 & 0.8183 \\
+S3 class weighting & Gradient Boosting & class\_weight=balanced & 0.6806 & 0.0107 & 3.0932 & 0.6995 & 0.6638 & 0.8233 \\
+\bottomrule
+\end{tabular}
+\end{table}

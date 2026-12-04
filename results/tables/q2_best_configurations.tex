@@ -1,0 +1,13 @@
+\begin{table}
+\label{tab:q2_best_configurations}
+\begin{tabular}{llrrr}
+\toprule
+model & params & cv\_macro\_f1\_mean & cv\_macro\_f1\_std & cv\_roc\_auc\_mean \\
+\midrule
+Dummy (majority) & strategy=most\_frequent & 0.4702 & 0.0000 & 0.5000 \\
+Logistic Regression & C=1, class\_weight=balanced & 0.6678 & 0.0089 & 0.7857 \\
+Naive Bayes & clf=CategoricalNB, alpha=10.0, pre=categorical-bins, n\_bins=10 & 0.6840 & 0.0121 & 0.7769 \\
+k-NN & n\_neighbors=5, weights=uniform & 0.6496 & 0.0090 & 0.7217 \\
+\bottomrule
+\end{tabular}
+\end{table}

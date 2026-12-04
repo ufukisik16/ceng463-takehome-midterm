@@ -1,0 +1,10 @@
+\begin{tabular}{>{\raggedright\arraybackslash}p{3.6cm}lrrrrrr}
+\toprule
+weight\_distribution & normalisation & draws & Logistic Regression & Categorical NB & Random Forest & AdaBoost & Gradient Boosting \\
+\midrule
+uniform simplex (Dirichlet 1) & minmax & 10,000 & 0.292 & 0.452 & 0.218 & 0.038 & 0.000 \\
+uniform simplex (Dirichlet 1) & rank & 10,000 & 0.214 & 0.525 & 0.146 & 0.114 & 0.000 \\
+around base weights (Dirichlet 20·w) & minmax & 10,000 & 0.006 & 0.371 & 0.613 & 0.009 & 0.000 \\
+around base weights (Dirichlet 20·w) & rank & 10,000 & 0.001 & 0.446 & 0.378 & 0.174 & 0.000 \\
+\bottomrule
+\end{tabular}

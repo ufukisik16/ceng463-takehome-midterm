@@ -1,0 +1,25 @@
+experiment,model,feature,perm_roc_auc_drop_mean,perm_roc_auc_drop_std,impurity_importance,impurity_rank,perm_rank,n_features,val_roc_auc_with_noise
+correlated group,Random Forest,emp.var.rate,0.011364383113971987,0.0012930846296894606,,,,,
+correlated group,Random Forest,cons.price.idx,0.009336133454929873,0.0030832344017627153,,,,,
+correlated group,Random Forest,cons.conf.idx,-0.0004061336436954055,0.0017865909769689695,,,,,
+correlated group,Random Forest,euribor3m,0.022349996224687786,0.003769995485505638,,,,,
+correlated group,Random Forest,nr.employed,0.03635489321765152,0.00238991314590281,,,,,
+correlated group,Random Forest,GROUP: all 5 jointly,0.22235607949155983,0.007002852713241284,,,,,
+correlated group,Random Forest,SUM of individual drops,0.07899927236754575,,,,,,
+correlated group,Gradient Boosting,emp.var.rate,7.765197991523864e-05,0.00018198270302466089,,,,,
+correlated group,Gradient Boosting,cons.price.idx,0.0076287116038941,0.002465965116495151,,,,,
+correlated group,Gradient Boosting,cons.conf.idx,0.004945297789554581,0.0008523698537280892,,,,,
+correlated group,Gradient Boosting,euribor3m,0.05099747142560497,0.003733001726817111,,,,,
+correlated group,Gradient Boosting,nr.employed,0.07444839885466453,0.0033778255846881986,,,,,
+correlated group,Gradient Boosting,GROUP: all 5 jointly,0.2075925364435613,0.006277628639350217,,,,,
+correlated group,Gradient Boosting,SUM of individual drops,0.13809753165363342,,,,,,
+noise columns added,Random Forest,noise_continuous,-0.0012482568675290851,0.002130843284004217,0.12342404362242877,3.0,20.0,21.0,0.8106076247150819
+noise columns added,Random Forest,noise_categorical_50,-0.003080005946116904,0.0038595969007595423,0.09004227382144776,4.0,21.0,21.0,0.8106076247150819
+noise columns added,Random Forest,euribor3m,0.02202366766869742,0.003105148730017393,0.17647725307127074,1.0,2.0,21.0,0.8106076247150819
+noise columns added,Random Forest,nr.employed,0.026010721886901057,0.002967833491519756,0.16678004618532374,2.0,1.0,21.0,0.8106076247150819
+noise columns added,Random Forest,age,0.0066413937037228645,0.0015926396762140037,0.0876703813490493,5.0,6.0,21.0,0.8106076247150819
+noise columns added,Gradient Boosting,noise_continuous,-0.0014998902799864488,0.0020648282180274406,0.046918654627088684,4.0,21.0,21.0,0.8180671108950794
+noise columns added,Gradient Boosting,noise_categorical_50,-0.0001983882365987122,0.0015875149647174478,0.019470435222873818,10.0,19.0,21.0,0.8180671108950794
+noise columns added,Gradient Boosting,nr.employed,0.06628312099168024,0.0035782727586241097,0.5238232129194613,1.0,1.0,21.0,0.8180671108950794
+noise columns added,Gradient Boosting,euribor3m,0.03911113664034971,0.004559359139087553,0.14898053429569283,2.0,2.0,21.0,0.8180671108950794
+noise columns added,Gradient Boosting,cons.conf.idx,0.00609072901280312,0.0010888313489036113,0.0608534757821583,3.0,6.0,21.0,0.8180671108950794

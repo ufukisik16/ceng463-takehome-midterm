@@ -1,0 +1,11 @@
+\begin{table}
+\label{tab:q4_tree_criterion}
+\begin{tabular}{llrrrrrrr}
+\toprule
+criterion & best\_params & cv\_macro\_f1 & cv\_macro\_f1\_std & cv\_train\_macro\_f1 & val\_macro\_f1 & val\_roc\_auc & n\_leaves & depth \\
+\midrule
+gini & ccp\_alpha=0.0005, class\_weight=balanced, max\_depth=4, min\_samples\_leaf=1 & 0.6874 & 0.0141 & 0.6897 & 0.7064 & 0.7915 & 10 & 4 \\
+entropy & ccp\_alpha=0.0005, class\_weight=balanced, max\_depth=8, min\_samples\_leaf=20 & 0.6869 & 0.0148 & 0.6949 & 0.7112 & 0.8080 & 35 & 8 \\
+\bottomrule
+\end{tabular}
+\end{table}

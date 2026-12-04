@@ -1,0 +1,45 @@
+[Q5] train=24705 val=8235; candidates: Logistic Regression, Categorical NB, Random Forest, AdaBoost, Gradient Boosting
+[Q5a] 5-fold CV (same CV object as Q2/Q4)
+              model  cv_macro_f1_mean  cv_macro_f1_std  prior_cv_macro_f1 (Q2/Q4)  abs_diff_vs_prior  cv_roc_auc_mean
+Logistic Regression          0.667753         0.008942                   0.667753                0.0         0.785727
+     Categorical NB          0.683992         0.012112                   0.683992                0.0         0.776897
+      Random Forest          0.709841         0.010222                   0.709841                0.0         0.788083
+           AdaBoost          0.694145         0.010102                   0.694145                0.0         0.769063
+  Gradient Boosting          0.680557         0.010704                   0.680557                0.0         0.791152
+[Q5a] fit on train, evaluate on validation
+              model  macro_f1  roc_auc    fit_s  predict_s
+Logistic Regression  0.682791 0.809884 0.241211   0.031766
+     Categorical NB  0.697855 0.800149 0.068794   0.033950
+      Random Forest  0.725382 0.808792 5.846684   0.309890
+           AdaBoost  0.711036 0.795892 1.333102   0.116864
+  Gradient Boosting  0.699508 0.823268 3.080003   0.044703
+[Q5b] robustness (MAIN): client-profile fields not recorded
+              model  mean_retention  mean_drop  macro_f1_at_0.6  retention_at_0.6  macro_f1_clean
+           AdaBoost        1.000000   0.000000         0.711036          1.000000        0.711036
+     Categorical NB        0.981530   0.012889         0.674344          0.966309        0.697855
+  Gradient Boosting        0.976914   0.016149         0.664415          0.949832        0.699508
+Logistic Regression        0.949677   0.034360         0.625439          0.916005        0.682791
+      Random Forest        0.994712   0.003836         0.719287          0.991597        0.725382
+[Q5b] robustness (supplementary): Gaussian noise on numeric features
+              model  mean_retention  mean_drop  macro_f1_at_1.0  retention_at_1.0  macro_f1_clean
+           AdaBoost        0.929723   0.049969         0.617833          0.868920        0.711036
+     Categorical NB        0.870827   0.090144         0.582510          0.834714        0.697855
+  Gradient Boosting        0.880948   0.083278         0.573454          0.819796        0.699508
+Logistic Regression        0.874388   0.085767         0.507846          0.743780        0.682791
+      Random Forest        0.929170   0.051379         0.649576          0.895495        0.725382
+[Q5c] paired bootstrap, B=2000
+  Random Forest - AdaBoost: observed +0.0143, 95% CI [+0.0027, +0.0264]
+[Q5d] multi-criteria selection
+                     weighted_score  rank
+model                                    
+Random Forest              0.628982     1
+Categorical NB             0.593427     2
+AdaBoost                   0.543637     3
+Logistic Regression        0.373217     4
+Gradient Boosting          0.325529     5
+                 weight_distribution normalisation  draws  win_share_Logistic Regression  win_share_Categorical NB  win_share_Random Forest  win_share_AdaBoost  win_share_Gradient Boosting
+       uniform simplex (Dirichlet 1)        minmax  10000                         0.2919                    0.4522                   0.2178              0.0381                          0.0
+       uniform simplex (Dirichlet 1)          rank  10000                         0.2139                    0.5253                   0.1464              0.1144                          0.0
+around base weights (Dirichlet 20·w)        minmax  10000                         0.0063                    0.3712                   0.6134              0.0091                          0.0
+around base weights (Dirichlet 20·w)          rank  10000                         0.0012                    0.4463                   0.3780              0.1745                          0.0
+[Q5] selected under current weights: Random Forest  -> FROZEN; test NOT touched.

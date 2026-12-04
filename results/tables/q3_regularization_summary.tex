@@ -1,0 +1,11 @@
+\begin{table}
+\label{tab:q3_regularization_summary}
+\begin{tabular}{llrrrrr}
+\toprule
+model & alpha\_grid & best\_alpha & best\_cv\_rmse & best\_cv\_rmse\_std & one\_se\_alpha & cv\_rmse\_at\_one\_se \\
+\midrule
+Ridge & logspace [0.001, 100000], 33 values & 0.1778 & 6.848e+04 & 1195 & 316.2 & 6.897e+04 \\
+Lasso & logspace [1, 100000], 26 values & 3.981 & 6.848e+04 & 1194 & 631 & 6.878e+04 \\
+\bottomrule
+\end{tabular}
+\end{table}

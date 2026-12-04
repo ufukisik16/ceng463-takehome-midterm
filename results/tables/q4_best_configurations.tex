@@ -1,0 +1,13 @@
+\begin{table}
+\label{tab:q4_best_configurations}
+\begin{tabular}{llrrrrrrr}
+\toprule
+model & params & n\_configs & cv\_macro\_f1\_mean & cv\_macro\_f1\_std & cv\_roc\_auc\_mean & cv\_pr\_auc\_mean & train\_macro\_f1\_mean & search\_s \\
+\midrule
+Decision Tree & ccp\_alpha=0.0005, class\_weight=balanced, criterion=gini, max\_depth=4, min\_samples\_leaf=1 & 216 & 0.6874 & 0.0141 & 0.7706 & 0.3707 & 0.6897 & 114.2069 \\
+Random Forest & class\_weight=balanced\_subsample, max\_depth=16, max\_features=0.5, min\_samples\_leaf=5 & 24 & 0.7098 & 0.0102 & 0.7881 & 0.4538 & 0.8141 & 275.6548 \\
+AdaBoost & class\_weight=balanced, base\_max\_depth=1, learning\_rate=0.1, n\_estimators=100 & 24 & 0.6941 & 0.0101 & 0.7691 & 0.3724 & 0.6944 & 185.5149 \\
+Gradient Boosting & class\_weight=balanced, learning\_rate=0.1, max\_depth=4, n\_estimators=100 & 24 & 0.6806 & 0.0107 & 0.7912 & 0.4633 & 0.6965 & 254.9819 \\
+\bottomrule
+\end{tabular}
+\end{table}

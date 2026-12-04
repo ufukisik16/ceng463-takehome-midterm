@@ -1,0 +1,12 @@
+\begin{tabular}{l>{\raggedright\arraybackslash}p{4.5cm}rlrrr}
+\toprule
+model & selected configuration & configs & CV RMSE (USD) & CV MAE (USD) & CV R² & CV train RMSE \\
+\midrule
+Dummy (mean) & strategy=mean & 1 & 115,644 ± 1,148 & 91,315 & -0.000 & 115,645 \\
+OLS & fit\_intercept=True & 1 & 68,485 ± 1,190 & 49,775 & 0.649 & 68,330 \\
+Ridge & alpha=0.1778 & 33 & 68,482 ± 1,195 & 49,774 & 0.649 & 68,331 \\
+Lasso & alpha=3.981 & 26 & 68,482 ± 1,194 & 49,774 & 0.649 & 68,331 \\
+Decision Tree & max\_depth=15, min\_samples\_leaf=20 & 45 & 60,337 ± 1,051 & 40,728 & 0.727 & 51,278 \\
+Random Forest & max\_features=0.5, min\_samples\_leaf=1 & 9 & 49,794 ± 963 & 33,066 & 0.814 & 18,491 \\
+\bottomrule
+\end{tabular}

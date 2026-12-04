@@ -1,0 +1,2 @@
+depth,criterion,class_weight,n_leaves,train_macro_f1,val_macro_f1,val_roc_auc
+3,gini,balanced,8,0.6800870795781118,0.6952288677804392,0.7886827198057602

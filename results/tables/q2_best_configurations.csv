@@ -1,0 +1,5 @@
+model,params,cv_macro_f1_mean,cv_macro_f1_std,cv_roc_auc_mean
+Dummy (majority),strategy=most_frequent,0.4701567746546166,2.783403846972834e-05,0.5
+Logistic Regression,"C=1, class_weight=balanced",0.6677529677575186,0.008942310489207728,0.7857267662555166
+Naive Bayes,"clf=CategoricalNB, alpha=10.0, pre=categorical-bins, n_bins=10",0.6839920893842322,0.012111954859136175,0.7768965700027223
+k-NN,"n_neighbors=5, weights=uniform",0.6496332019718714,0.008978297804845567,0.7216941397620286

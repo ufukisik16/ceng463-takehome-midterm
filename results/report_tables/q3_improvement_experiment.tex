@@ -1,0 +1,18 @@
+\begin{tabular}{l>{\raggedright\arraybackslash}p{3.6cm}rrrrrrr}
+\toprule
+learner & variant & cv\_rmse & cv\_rmse\_std & cv\_mae & cv\_r2 & val\_MAE & val\_RMSE & val\_R2 \\
+\midrule
+Ridge (alpha by GCV on train) & baseline & 68,537 & 1,111 & 49,799 & 0.648 & 50,404 & 69,956 & 0.632 \\
+Ridge (alpha by GCV on train) & + ratio features & 67,962 & 1,296 & 49,173 & 0.654 & 49,406 & 68,999 & 0.642 \\
+Ridge (alpha by GCV on train) & + log1p counts & 66,503 & 677.379 & 48,128 & 0.669 & 48,666 & 68,399 & 0.648 \\
+Ridge (alpha by GCV on train) & + ratios + log1p counts & 65,271 & 1,141 & 47,323 & 0.681 & 47,750 & 66,698 & 0.665 \\
+Ridge (alpha by GCV on train) & log target & 87,059 & 1,861 & 51,156 & 0.433 & 51,630 & 85,043 & 0.456 \\
+Ridge (alpha by GCV on train) & ratios + log1p counts + log target & 88,537 & 9,900 & 48,721 & 0.406 & 49,024 & 81,700 & 0.498 \\
+Random Forest (max\_features=0.5, min\_samples\_leaf=1) & baseline & 49,794 & 963.144 & 33,066 & 0.814 & 32,774 & 50,285 & 0.810 \\
+Random Forest (max\_features=0.5, min\_samples\_leaf=1) & + ratio features & 49,720 & 1,325 & 33,042 & 0.815 & 32,919 & 50,224 & 0.810 \\
+Random Forest (max\_features=0.5, min\_samples\_leaf=1) & + log1p counts & 49,801 & 950.259 & 33,071 & 0.814 & 32,754 & 50,279 & 0.810 \\
+Random Forest (max\_features=0.5, min\_samples\_leaf=1) & + ratios + log1p counts & 49,712 & 1,327 & 33,037 & 0.815 & 32,919 & 50,209 & 0.810 \\
+Random Forest (max\_features=0.5, min\_samples\_leaf=1) & log target & 51,275 & 942.040 & 32,839 & 0.803 & 32,534 & 51,693 & 0.799 \\
+Random Forest (max\_features=0.5, min\_samples\_leaf=1) & ratios + log1p counts + log target & 50,709 & 1,203 & 32,500 & 0.807 & 32,442 & 51,319 & 0.802 \\
+\bottomrule
+\end{tabular}

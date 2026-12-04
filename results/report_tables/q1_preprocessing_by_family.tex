@@ -1,0 +1,11 @@
+\begin{tabular}{>{\raggedright\arraybackslash}p{3cm}>{\raggedright\arraybackslash}p{4cm}>{\raggedright\arraybackslash}p{4cm}l}
+\toprule
+model family & numeric & categorical & scaling needed \\
+\midrule
+Logistic Regression & median impute + missing indicator, standardise & one-hot (ignore unseen) & yes \\
+k-NN & median impute + missing indicator, standardise & one-hot (ignore unseen) & yes (distance-based) \\
+Gaussian NB & median impute + missing indicator, standardise (optional) & one-hot & no (per-feature variance) \\
+Categorical NB & median impute, quantile binning & ordinal codes & no \\
+Decision tree / RF / boosting & median impute + missing indicator, no scaling & one-hot or ordinal & no (split thresholds invariant) \\
+\bottomrule
+\end{tabular}

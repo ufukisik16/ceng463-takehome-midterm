@@ -1,0 +1,27 @@
+\begin{tabular}{lllrrrrrrr>{\raggedright\arraybackslash}p{5.2cm}}
+\toprule
+column & role & type & n\_unique & n\_unknown & pct\_unknown & min & median & max & n\_extreme\_3IQR & notes \\
+\midrule
+age & feature & numeric & 78 & 0 & 0.00 & 17.00 & 38.00 & 98.00 & 4.00 & -- \\
+job & feature & categorical & 12 & 330 & 0.80 & -- & -- & -- & -- & -- \\
+marital & feature & categorical & 4 & 80 & 0.19 & -- & -- & -- & -- & -- \\
+education & feature & categorical & 8 & 1,731 & 4.20 & -- & -- & -- & -- & rare levels (<30): illiterate=18 \\
+default & feature & categorical & 3 & 8,597 & 20.87 & -- & -- & -- & -- & rare levels (<30): yes=3 \\
+housing & feature & categorical & 3 & 990 & 2.40 & -- & -- & -- & -- & -- \\
+loan & feature & categorical & 3 & 990 & 2.40 & -- & -- & -- & -- & -- \\
+contact & feature & categorical & 2 & 0 & 0.00 & -- & -- & -- & -- & -- \\
+month & feature & categorical & 10 & 0 & 0.00 & -- & -- & -- & -- & -- \\
+day\_of\_week & feature & categorical & 5 & 0 & 0.00 & -- & -- & -- & -- & -- \\
+duration & excluded (post-outcome) & numeric & 1,544 & 0 & 0.00 & 0.00 & 180.00 & 4,918 & 1,043 & known only after call ends; duration=0 rows: 4 \\
+campaign & feature & numeric & 42 & 0 & 0.00 & 1.00 & 2.00 & 56.00 & 1,094 & -- \\
+pdays & feature & numeric & 27 & 0 & 0.00 & 0.00 & 999.00 & 999.00 & 0.00 & sentinel 999 in 96.3\% of rows \\
+previous & feature & numeric & 8 & 0 & 0.00 & 0.00 & 0.00 & 7.00 & 0.00 & -- \\
+poutcome & feature & categorical & 3 & 0 & 0.00 & -- & -- & -- & -- & -- \\
+emp.var.rate & feature & numeric & 10 & 0 & 0.00 & -3.40 & 1.10 & 1.40 & 0.00 & |r|$\ge$0.9 with euribor3m, nr.employed \\
+cons.price.idx & feature & numeric & 26 & 0 & 0.00 & 92.20 & 93.75 & 94.77 & 0.00 & -- \\
+cons.conf.idx & feature & numeric & 26 & 0 & 0.00 & -50.80 & -41.80 & -26.90 & 0.00 & -- \\
+euribor3m & feature & numeric & 316 & 0 & 0.00 & 0.63 & 4.86 & 5.04 & 0.00 & |r|$\ge$0.9 with emp.var.rate, nr.employed \\
+nr.employed & feature & numeric & 11 & 0 & 0.00 & 4,964 & 5,191 & 5,228 & 0.00 & |r|$\ge$0.9 with emp.var.rate, euribor3m \\
+y & target & categorical & 2 & 0 & 0.00 & -- & -- & -- & -- & -- \\
+\bottomrule
+\end{tabular}

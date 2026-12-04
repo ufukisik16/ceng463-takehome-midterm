@@ -1,0 +1,14 @@
+\begin{table}
+\label{tab:q5_test_metrics}
+\begin{tabular}{lrrrrrrrrrrrrrrr}
+\toprule
+model & selected & accuracy & macro\_f1 & roc\_auc & pr\_auc & precision\_0 & recall\_0 & f1\_0 & precision\_1 & recall\_1 & f1\_1 & TN & FP & FN & TP \\
+\midrule
+Logistic Regression & False & 0.8324 & 0.6796 & 0.7907 & 0.4386 & 0.9480 & 0.8582 & 0.9009 & 0.3605 & 0.6293 & 0.4584 & 6272 & 1036 & 344 & 584 \\
+Categorical NB & False & 0.8507 & 0.6926 & 0.7840 & 0.4171 & 0.9447 & 0.8834 & 0.9130 & 0.3923 & 0.5927 & 0.4721 & 6456 & 852 & 378 & 550 \\
+Random Forest & True & 0.8746 & 0.7082 & 0.7882 & 0.4614 & 0.9390 & 0.9183 & 0.9285 & 0.4518 & 0.5302 & 0.4879 & 6711 & 597 & 436 & 492 \\
+AdaBoost & False & 0.8683 & 0.6906 & 0.7723 & 0.3868 & 0.9340 & 0.9163 & 0.9251 & 0.4264 & 0.4903 & 0.4561 & 6696 & 612 & 473 & 455 \\
+Gradient Boosting & False & 0.8368 & 0.6843 & 0.7943 & 0.4616 & 0.9483 & 0.8632 & 0.9037 & 0.3687 & 0.6293 & 0.4650 & 6308 & 1000 & 344 & 584 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,26 @@
+{
+  "Dummy (mean)": {
+    "params": "strategy=mean",
+    "cv_rmse": 115643.64681313737
+  },
+  "OLS": {
+    "params": "fit_intercept=True",
+    "cv_rmse": 68484.65043966708
+  },
+  "Ridge": {
+    "params": "alpha=0.1778",
+    "cv_rmse": 68481.61844424592
+  },
+  "Lasso": {
+    "params": "alpha=3.981",
+    "cv_rmse": 68481.64354360953
+  },
+  "Decision Tree": {
+    "params": "max_depth=15, min_samples_leaf=20",
+    "cv_rmse": 60337.19345166724
+  },
+  "Random Forest": {
+    "params": "max_features=0.5, min_samples_leaf=1",
+    "cv_rmse": 49794.28726432162
+  }
+}

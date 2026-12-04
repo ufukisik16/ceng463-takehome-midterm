@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# LaTeX build files (keep main.tex and main.pdf)
+report/*.aux
+report/*.fdb_latexmk
+report/*.fls
+report/*.log
+report/*.out
+report/*.toc
+report/*.tmp
+report/*.bak
+report/main_skeleton.tex
+
+# Not part of the repository
+dist/
+Claude outputs/
+CENG463_Fall_2026_27_TakeHome.pdf
+PROGRESS.md
+PROGRESS_Q5_update.md
+WRITING_GUIDE.md

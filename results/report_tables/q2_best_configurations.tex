@@ -1,0 +1,10 @@
+\begin{tabular}{l>{\raggedright\arraybackslash}p{6cm}lr}
+\toprule
+model & selected configuration & CV Macro-F1 & CV ROC-AUC \\
+\midrule
+Dummy (majority) & strategy=most\_frequent & 0.470 ± 0.000 & 0.500 \\
+Logistic Regression & C=1, class\_weight=balanced & 0.668 ± 0.009 & 0.786 \\
+Naive Bayes & clf=CategoricalNB, alpha=10.0, pre=categorical-bins, n\_bins=10 & 0.684 ± 0.012 & 0.777 \\
+k-NN & n\_neighbors=5, weights=uniform & 0.650 ± 0.009 & 0.722 \\
+\bottomrule
+\end{tabular}

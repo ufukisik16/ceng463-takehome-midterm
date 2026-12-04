@@ -1,0 +1,35 @@
+\begin{tabular}{llllr}
+\toprule
+analysis & variation & normalisation & winner & winner\_margin \\
+\midrule
+base & base weights & minmax & Random Forest & 0.036 \\
+base & base weights & rank & Categorical NB & 0.013 \\
+one-at-a-time & performance x0 & minmax & Categorical NB & 0.110 \\
+one-at-a-time & performance x0.5 & minmax & Categorical NB & 0.109 \\
+one-at-a-time & performance x1.5 & minmax & Random Forest & 0.132 \\
+one-at-a-time & performance x2 & minmax & Random Forest & 0.168 \\
+one-at-a-time & robustness x0 & minmax & Categorical NB & 0.021 \\
+one-at-a-time & robustness x0.5 & minmax & Random Forest & 0.010 \\
+one-at-a-time & robustness x1.5 & minmax & Random Forest & 0.056 \\
+one-at-a-time & robustness x2 & minmax & Random Forest & 0.054 \\
+one-at-a-time & interpretability x0 & minmax & Random Forest & 0.145 \\
+one-at-a-time & interpretability x0.5 & minmax & Random Forest & 0.099 \\
+one-at-a-time & interpretability x1.5 & minmax & Categorical NB & 0.019 \\
+one-at-a-time & interpretability x2 & minmax & Categorical NB & 0.067 \\
+one-at-a-time & cost x0 & minmax & Random Forest & 0.165 \\
+one-at-a-time & cost x0.5 & minmax & Random Forest & 0.120 \\
+one-at-a-time & cost x1.5 & minmax & Categorical NB & 0.037 \\
+one-at-a-time & cost x2 & minmax & Categorical NB & 0.100 \\
+one-at-a-time & implementation\_simplicity x0 & minmax & Random Forest & 0.039 \\
+one-at-a-time & implementation\_simplicity x0.5 & minmax & Random Forest & 0.037 \\
+one-at-a-time & implementation\_simplicity x1.5 & minmax & Random Forest & 0.034 \\
+one-at-a-time & implementation\_simplicity x2 & minmax & Random Forest & 0.032 \\
+equal & all criteria equal & minmax & Categorical NB & 0.089 \\
+equal & all criteria equal & rank & Categorical NB & 0.125 \\
+single criterion & only performance & minmax & Random Forest & 0.373 \\
+single criterion & only robustness & minmax & AdaBoost & 0.105 \\
+single criterion & only interpretability & minmax & Logistic Regression & 0.250 \\
+single criterion & only cost & minmax & Categorical NB & 0.179 \\
+single criterion & only implementation\_simplicity & minmax & Logistic Regression & 0.500 \\
+\bottomrule
+\end{tabular}

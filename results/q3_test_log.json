@@ -1,0 +1,13 @@
+{
+  "run_utc": "2026-12-03T09:52:52+00:00",
+  "n_test": 4128,
+  "models": [
+    "Dummy (mean)",
+    "OLS",
+    "Ridge",
+    "Lasso",
+    "Decision Tree",
+    "Random Forest"
+  ],
+  "note": "one-time evaluation of the CV-selected Q3 models (fitted on train)"
+}

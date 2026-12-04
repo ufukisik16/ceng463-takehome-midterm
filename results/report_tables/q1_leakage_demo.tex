@@ -1,0 +1,12 @@
+\begin{tabular}{>{\raggedright\arraybackslash}p{6.5cm}lll}
+\toprule
+experiment & procedure & ROC-AUC (CV) & Macro-F1 (CV) \\
+\midrule
+A: real features, duration excluded & VALID & 0.785 ± 0.011 & 0.647 ± 0.011 \\
+A: real features + duration (post-outcome leak) & INVALID (demonstration only) & 0.934 ± 0.004 & 0.736 ± 0.014 \\
+B: preprocessing fitted inside each CV fold & VALID & 0.785 ± 0.011 & 0.647 ± 0.011 \\
+B: preprocessing fitted on all rows before CV & INVALID (demonstration only) & 0.786 ± 0.011 & 0.646 ± 0.011 \\
+C: 1000 noise feats, SelectKBest(k=20) inside CV & VALID & 0.504 ± 0.007 & 0.470 ± 0.000 \\
+C: 1000 noise feats, SelectKBest(k=20) on all rows & INVALID (demonstration only) & 0.562 ± 0.015 & 0.470 ± 0.000 \\
+\bottomrule
+\end{tabular}

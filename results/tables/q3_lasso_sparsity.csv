@@ -1,0 +1,27 @@
+alpha,n_nonzero,cv_rmse,zeroed_features
+1.0,12,68483.34127136672,
+1.5848931924611136,12,68482.74779089859,
+2.51188643150958,12,68482.06743128659,
+3.981071705534973,12,68481.64354360953,
+6.309573444801933,12,68482.61585964047,
+10.0,12,68488.28242391493,
+15.848931924611142,12,68507.61453146455,
+25.11886431509581,12,68544.52293768266,
+39.810717055349734,12,68554.32447142286,
+63.09573444801933,11,68565.38258442223,ocean_proximity_ISLAND
+100.0,11,68569.46124296324,ocean_proximity_ISLAND
+158.48931924611142,11,68580.56088937214,ocean_proximity_ISLAND
+251.18864315095823,11,68610.15832366158,ocean_proximity_ISLAND
+398.1071705534973,10,68673.32261867497,"ocean_proximity_ISLAND, ocean_proximity_NEAR BAY"
+630.9573444801937,9,68784.0332145221,"total_rooms, ocean_proximity_ISLAND, ocean_proximity_NEAR BAY"
+1000.0,9,69033.85260776909,"total_rooms, ocean_proximity_ISLAND, ocean_proximity_NEAR BAY"
+1584.893192461114,8,69657.34707853202,"total_rooms, ocean_proximity_ISLAND, ocean_proximity_NEAR BAY, ocean_proximity_NEAR OCEAN"
+2511.886431509582,7,71035.6959406941,"latitude, total_rooms, ocean_proximity_ISLAND, ocean_proximity_NEAR BAY, ocean_proximity_NEAR OCEAN"
+3981.0717055349733,6,72747.6881803224,"latitude, total_rooms, households, ocean_proximity_ISLAND, ocean_proximity_NEAR BAY, ocean_proximity_NEAR OCEAN"
+6309.573444801937,4,74659.82918319677,"longitude, latitude, total_rooms, population, households, ocean_proximity_ISLAND, ocean_proximity_NEAR BAY, ocean_proximity_NEAR OCEAN"
+10000.0,3,77136.88192636857,"longitude, latitude, total_rooms, total_bedrooms, population, households, ocean_proximity_ISLAND, ocean_proximity_NEAR BAY, ocean_proximity_NEAR OCEAN"
+15848.93192461114,3,82116.03971453945,"longitude, latitude, total_rooms, total_bedrooms, population, households, ocean_proximity_ISLAND, ocean_proximity_NEAR BAY, ocean_proximity_NEAR OCEAN"
+25118.86431509582,1,87540.22979606825,"longitude, latitude, housing_median_age, total_rooms, total_bedrooms, population, households, ocean_proximity_INLAND, ocean_proximity_ISLAND, ocean_proximity_NEAR BAY, ocean_proximity_NEAR OCEAN"
+39810.71705534977,1,92834.63857409122,"longitude, latitude, housing_median_age, total_rooms, total_bedrooms, population, households, ocean_proximity_INLAND, ocean_proximity_ISLAND, ocean_proximity_NEAR BAY, ocean_proximity_NEAR OCEAN"
+63095.73444801943,1,104957.05352118146,"longitude, latitude, housing_median_age, total_rooms, total_bedrooms, population, households, ocean_proximity_INLAND, ocean_proximity_ISLAND, ocean_proximity_NEAR BAY, ocean_proximity_NEAR OCEAN"
+100000.0,0,115643.64681313737,"longitude, latitude, housing_median_age, total_rooms, total_bedrooms, population, households, median_income, ocean_proximity_INLAND, ocean_proximity_ISLAND, ocean_proximity_NEAR BAY, ocean_proximity_NEAR OCEAN"

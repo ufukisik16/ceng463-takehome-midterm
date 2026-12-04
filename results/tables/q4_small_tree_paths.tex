@@ -1,0 +1,17 @@
+\begin{table}
+\label{tab:q4_small_tree_paths}
+\begin{tabular}{rllrrrr}
+\toprule
+leaf & decision\_path & predicted & n\_train & train\_yes\_rate & n\_val & val\_yes\_rate \\
+\midrule
+1 & nr.employed <= 5088 AND previously contacted (pdays != 999) AND campaign <= 7.5 & yes & 757 & 0.695 & 227 & 0.740 \\
+2 & nr.employed <= 5088 AND previously contacted (pdays != 999) AND campaign > 7.5 & no & 2 & 0.000 & 1 & 0.000 \\
+3 & nr.employed <= 5088 AND never contacted before (pdays = 999) AND contact in \{cellular\} & yes & 1879 & 0.376 & 603 & 0.428 \\
+4 & nr.employed <= 5088 AND never contacted before (pdays = 999) AND contact in \{telephone\} & yes & 355 & 0.211 & 123 & 0.285 \\
+5 & nr.employed > 5088 AND cons.conf.idx <= -46.65 AND default in \{no\} & yes & 1425 & 0.227 & 515 & 0.219 \\
+6 & nr.employed > 5088 AND cons.conf.idx <= -46.65 AND default in \{unknown, yes\} & no & 215 & 0.051 & 77 & 0.052 \\
+7 & nr.employed > 5088 AND cons.conf.idx > -46.65 AND cons.price.idx <= 93.96 & no & 12809 & 0.069 & 4205 & 0.065 \\
+8 & nr.employed > 5088 AND cons.conf.idx > -46.65 AND cons.price.idx > 93.96 & no & 7263 & 0.036 & 2484 & 0.031 \\
+\bottomrule
+\end{tabular}
+\end{table}

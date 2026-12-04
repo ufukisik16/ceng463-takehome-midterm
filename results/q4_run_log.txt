@@ -1,0 +1,39 @@
+[Q4] train=24705 val=8235
+[Q4a] tuning (5-fold stratified CV on train, select by Macro-F1); reference NB: n_bins=10, alpha=10
+  Decision Tree      best CV Macro-F1=0.6874  [ccp_alpha=0.0005, class_weight=balanced, criterion=gini, max_depth=4, min_samples_leaf=1]  (114s)
+  Random Forest      best CV Macro-F1=0.7098  [class_weight=balanced_subsample, max_depth=16, max_features=0.5, min_samples_leaf=5]  (276s)
+  AdaBoost           best CV Macro-F1=0.6941  [class_weight=balanced, base_max_depth=1, learning_rate=0.1, n_estimators=100]  (186s)
+  Gradient Boosting  best CV Macro-F1=0.6806  [class_weight=balanced, learning_rate=0.1, max_depth=4, n_estimators=100]  (255s)
+[Q4b] single tree
+criterion                                                               best_params  cv_macro_f1  cv_macro_f1_std  cv_train_macro_f1  val_macro_f1  val_roc_auc  n_leaves  depth
+     gini  ccp_alpha=0.0005, class_weight=balanced, max_depth=4, min_samples_leaf=1     0.687372         0.014053           0.689682      0.706389     0.791468        10      4
+  entropy ccp_alpha=0.0005, class_weight=balanced, max_depth=8, min_samples_leaf=20     0.686891         0.014831           0.694876      0.711190     0.807959        35      8
+[Q4c] random forest sweeps
+[Q4d] boosting curves
+    AdaBoost lr=0.05: done
+    AdaBoost lr=0.1: done
+    AdaBoost lr=0.3: done
+    AdaBoost lr=1.0: done
+    Gradient Boosting lr=0.05: done
+    Gradient Boosting lr=0.1: done
+    Gradient Boosting lr=0.3: done
+    Gradient Boosting lr=1.0: done
+[Q4e] comparison, importance
+                        model  cv_macro_f1_mean  accuracy  macro_f1  roc_auc    fit_s  predict_s
+Categorical NB (Q2 reference)          0.683992  0.852580  0.697855 0.800149 0.064473   0.032227
+                Decision Tree          0.687372  0.858895  0.706389 0.791468 0.069496   0.025188
+                Random Forest          0.709841  0.883060  0.725382 0.808792 5.972309   0.285031
+                     AdaBoost          0.694145  0.879781  0.711036 0.795892 1.078699   0.095014
+            Gradient Boosting          0.680557  0.844687  0.699508 0.823268 2.771641   0.049016
+    permutation importance: Decision Tree
+    permutation importance: Random Forest
+    permutation importance: AdaBoost
+    permutation importance: Gradient Boosting
+    permutation importance: Categorical NB (Q2 reference)
+[Q4] sensitivity sweeps
+    sensitivity: Decision Tree
+    sensitivity: Random Forest
+    sensitivity: AdaBoost
+    sensitivity: Gradient Boosting
+[Q4] done
+EXIT 0
